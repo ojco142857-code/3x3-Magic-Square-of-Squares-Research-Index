@@ -1,0 +1,35 @@
+name: MILO catalog
+on:
+  push:
+    branches: [main]
+    paths: [build.py, .github/workflows/index.yml]
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: milo-index
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check incremental updates
+        run: python3 build.py 1000
+      - name: Collect public metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(date -u +%u)" = 7 ]; then export AUDIT=true; fi
+          python3 build.py
+      - name: Publish complete snapshot
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add blocks README.md CITATION.cff *.json *.xml llms.txt catalog.db.gz
+          git diff --cached --quiet && exit 0
+          git commit -m 'Refresh public MILO research catalog'
+          git push origin HEAD:main
