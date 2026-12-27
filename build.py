@@ -14,7 +14,7 @@ HOME = 'https://github.com/' + REPO
 RAW = 'https://raw.githubusercontent.com/' + REPO + '/main/'
 AUTHOR = 'Guillermo Antonio Rojas Aviles'
 TITLE = 'MILO · 3×3 Magic Square of Squares Research Index'
-PAT = re.compile(r'MILO[-_]Theorem[-_](\d+)|3x3-Magic-Squares?-of-Squares.*?\b(N\d+)\b', re.I)
+PAT = re.compile(r'^(?:MILO[-_](?:Theorem|Teorema)[-_](\d+)|3x3-Magic-Squares?-of-Squares.*?\b(N\d+)\b|MILO[-_]Block[-_](\d+))', re.I)
 TAGS = {'Lean 4':r'\.lean\b|lean ?4', 'elliptic curves':'elliptic|elíptica',
         'infinite descent':'infinite descent|descenso infinito',
         'modular obstructions':'modular|congruen', 'Diophantine equations':'diophant|diofánt',
@@ -45,7 +45,8 @@ def inventory():
         for r in rows:
             m = PAT.search(r['name'])
             if m and not r['private'] and not r['fork'] and r['owner']['login']==OWNER:
-                result[str(r['id'])] = dict(name=r['name'],number=int(m[1]) if m[1] else m[2],
+                result[str(r['id'])] = dict(name=r['name'],number=int(m[1]) if m[1] else m[2] or 'Block '+m[3],
+                    kind='theorem' if m[1] else 'series' if m[2] else 'block',
                     url=r['html_url'],created=r['created_at'],pushed=r['pushed_at'],
                     branch=r['default_branch'],description=r['description'] or '',keywords=r.get('topics',[]))
         if len(rows)<100: break
@@ -126,7 +127,7 @@ def collect(old,limit):
     queue=[]
     for key,r in inv.items():
         prev=old.get(key,{})
-        same=all(prev.get(k)==v for k,v in r.items())
+        same=all(prev.get(k,v if k=='kind' else None)==v for k,v in r.items())
         out[key]=dict(prev if same else {},**r)
         if prev.get('zenodo'): out[key]['zenodo']=prev['zenodo']
         if not same or not prev.get('checked') or os.getenv('AUDIT')=='true':
@@ -238,7 +239,7 @@ Ordered by GitHub repository ID. Each link shows up to 100 records.
 
 Read index.json and fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM catalog WHERE number = 530. The sitemap lists raw block URLs for crawlers.
 
-Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
+Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N, MILO-Teorema-N, MILO-Block-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
 
 GitHub Actions checks inventory every six hours and rotates through older records on Sundays. Only changed or pending records need detailed requests during normal runs. A failed build leaves the published commit intact.
 """)
