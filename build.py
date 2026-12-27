@@ -92,6 +92,64 @@ def enrich(r):
         doi_mentions=sorted(set(re.findall(r'10\.5281/zenodo\.\d+',body,re.I))),
         lean=lean,topics=tags,checked=dt.date.today().isoformat())
 
+import subprocess, tempfile
+from zoneinfo import ZoneInfo
+
+def inspect_history(folder,r):
+    def git(*args):
+        return subprocess.check_output(['git','-C',folder,*args],timeout=30).decode('utf8','replace')
+    wanted={m['declaration'] for m in r.get('members',[])}
+    result={}
+    for row in git('log','--reverse','--first-parent','--format=%H %ct').splitlines():
+        sha,epoch=row.split()
+        when=dt.datetime.fromtimestamp(int(epoch),dt.timezone.utc)
+        stamp=dict(sha=sha,commit=r['url']+'/commit/'+sha,utc=when.strftime('%Y-%m-%dT%H:%M:%SZ'),
+                   colombia=when.astimezone(ZoneInfo('America/Bogota')).isoformat())
+        files=git('ls-tree','-r','--name-only','-z',sha).strip('\0').split('\0')
+        for path in files:
+            if not path.endswith('.lean') or path.split('/')[-1]=='lakefile.lean' or '.lake/' in path: continue
+            code=git('show',sha+':'+path)
+            for i,line in enumerate(code.splitlines(),1):
+                m=re.match(r'^\s*(?:@\[[^\]]*\]\s*)?(?:(?:private|protected|noncomputable)\s+)*(?:theorem|lemma)\s+([^\s:(\[]+)',line)
+                if not m: continue
+                name=m[1]
+                entry=dict(stamp,declaration=name,source=r['url']+'/blob/'+sha+'/'+quote(path)+'#L'+str(i))
+                result.setdefault('first_lean',entry)
+                if name in wanted:
+                    result.setdefault('declarations',{})[name]=entry
+                    wanted.remove(name)
+        if result and not wanted: break
+    if wanted: raise ValueError('Missing historical declarations')
+    return result or {'status':'no matching Lean declaration'}
+
+def histories(records):
+    queue=[r for r in records.values() if r.get('checked') and not r.get('history')]
+    print('Historical scans queued',len(queue),flush=True)
+    for r in queue[:200]:
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                subprocess.run(['git','clone','--quiet','--bare','--single-branch','--no-tags','--branch',r['branch'],
+                                'https://github.com/'+OWNER+'/'+r['name']+'.git',folder],check=True,timeout=75)
+                r['history']=inspect_history(folder,r)
+        except (subprocess.SubprocessError,OSError,ValueError) as e:
+            print('History pending',r['name'],str(e)[:100])
+
+def timeline(r,member=None):
+    h=r.get('history',{})
+    first=h.get('declarations',{}).get(member['declaration']) if member and 'declaration' in member else h.get('first_lean')
+    return dict(repository_created_utc=r['created'],first_lean=first,zenodo_dates=r.get('zenodo_dates',{}))
+
+def chronology(t):
+    first=t['first_lean']
+    parts=['GitHub · '+t['repository_created_utc']]
+    if first:
+        parts+=['[Primer registro Lean · '+first['utc']+']('+first['commit']+')',
+                'Colombia · '+first['colombia'],'[Fuente histórica]('+first['source']+')']
+    else: parts.append('Sin fecha Lean verificada')
+    for doi,date in sorted(t['zenodo_dates'].items()):
+        parts.append('[Zenodo · '+date+'](https://doi.org/'+doi+')')
+    return '  \n'.join(parts)
+
 def zenodo(records):
     # Match registered DOI metadata by exact repository URL. Never match on number alone.
     mapping={r['url'].lower():r for r in records.values()}
@@ -112,6 +170,10 @@ def zenodo(records):
                     target=ref.get('relatedIdentifier','').lower().split('/tree/')[0].rstrip('/').removesuffix('.git')
                     if target in mapping:
                         r=mapping[target]
+                        issued=next((d['date'] for d in (info.get('dates') or []) if d.get('dateType')=='Issued'),None)
+                        date=issued or info.get('published') or ''
+                        if re.fullmatch(r'\d{4}-\d\d-\d\d',date):
+                            r.setdefault('zenodo_dates',{})[doi]=date
                         r['zenodo']=sorted(set(r.get('zenodo',[])+[doi]))
             url=page.get('links',{}).get('next')
     except (OSError,KeyError,ValueError,TypeError) as e:
@@ -176,6 +238,7 @@ def render(records):
             for t in r.get('topics',[]): topics.setdefault(t,[]).append(key)
             md.append('### ['+r['name']+']('+r['url']+')')
             md.append(escape(r.get('title',r['description'])))
+            md.append(chronology(timeline(r)))
             if r.get('summary'): md.append(escape(r['summary']))
             if r.get('zenodo'): md.append('Zenodo · '+' · '.join('['+d+'](https://doi.org/'+d+')' for d in r['zenodo']))
             if r.get('doi_mentions'): md.append('DOI mentions · '+' · '.join('['+d+'](https://doi.org/'+d+')' for d in r['doi_mentions']))
@@ -183,10 +246,15 @@ def render(records):
         blocks.append(dict(url=RAW+name+'.json',path=name+'.json',count=len(block),sha256=hashlib.sha256(Path(name+'.json').read_bytes()).hexdigest()))
     assert db.execute('SELECT count(*) FROM catalog').fetchone()[0]==len(rows)
     import gzip
+    db.execute('CREATE TABLE chronology(number,repository_id INTEGER,created_utc TEXT,first_lean_utc TEXT,colombia TEXT,commit_url TEXT,source TEXT,zenodo_dates TEXT)')
+    def add_date(number,key,t):
+        first=t['first_lean'] or {}
+        db.execute('INSERT INTO chronology VALUES(?,?,?,?,?,?,?,?)',(number,int(key),t['repository_created_utc'],first.get('utc'),first.get('colombia'),first.get('commit'),first.get('source'),json.dumps(t['zenodo_dates'])))
     by_id={}
     groups=[]
     db.execute('CREATE TABLE theorems(number INTEGER, repository_id INTEGER, declaration TEXT, source TEXT, PRIMARY KEY(number,repository_id))')
     for key,r in rows:
+        if r.get('kind')=='series': add_date(r['number'],key,timeline(r))
         members=r.get('members',[])
         if isinstance(r['number'],int):
             members=[dict(number=r['number'],source=r['url'])]
@@ -194,7 +262,8 @@ def render(records):
             groups.append((r,members))
         for member in members:
             n=member['number']
-            ref=dict(repository_id=key,repository=r['url'],collection=r['number'],**member)
+            ref=dict(chronology=timeline(r,member),repository_id=key,repository=r['url'],collection=r['number'],**member)
+            add_date(n,key,ref["chronology"])
             by_id.setdefault(n,[]).append(ref)
             db.execute('INSERT INTO theorems VALUES(?,?,?,?)',(n,int(key),member.get('declaration'),member['source']))
     pages=[]
@@ -214,6 +283,7 @@ def render(records):
                     listing.append('['+r['number']+']('+r['url']+') · [Lean '+chr(96)+ref['declaration']+chr(96)+']('+ref['source']+')')
                 else:
                     listing.append('['+r['name']+']('+r['url']+') · '+escape(r.get('title') or r['description']))
+                listing.append(chronology(ref['chronology']))
         write(path+'.md','\n\n'.join(listing)+'\n')
     group_md=[]
     for r,members in groups:
@@ -222,7 +292,9 @@ def render(records):
     if len(data)>90000000: raise ValueError('Split database before publishing')
     Path('catalog.db.gz').write_bytes(data)
     db.close()
-    write('index.json',dict(author=AUTHOR,title=TITLE,theorem_count=len(ids),theorem_pages=pages,count=len(rows),pending=pending,blocks=blocks,topics=RAW+'topics.json',latest=RAW+'latest.json'))
+    dated=sum(any(ref['chronology']['first_lean'] for ref in refs) for refs in by_id.values())
+    dated_z=sum(bool(r.get('zenodo_dates')) for r in records.values())
+    write('index.json',dict(dated_theorems=dated,dated_zenodo_repositories=dated_z,author=AUTHOR,title=TITLE,theorem_count=len(ids),theorem_pages=pages,count=len(rows),pending=pending,blocks=blocks,topics=RAW+'topics.json',latest=RAW+'latest.json'))
     write('topics.json',topics)
     write('latest.json',latest)
     write('llms.txt',f'# {TITLE}\n\n> Public research metadata by {AUTHOR}. Follow theorem_pages[].url for individual theorems and blocks[].url in the JSON index. Cite original sources, check assumptions.\n\n- [Index]({RAW}index.json)\n- [Recent]({RAW}latest.json)\n- [Topics]({RAW}topics.json)\n')
@@ -271,6 +343,14 @@ repository-code: "{HOME}"
 Research on 3×3 magic squares of distinct perfect squares, prime factors of the center, modular obstructions and Lean 4 formalization. Each entry links to the author's original repository.
 
 Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro representa un repositorio. Para citar un teorema, consulte el enunciado, las hipótesis y el DOI en la fuente original.
+
+## Chronology / Cronología
+
+**{dated} de {len(ids)} teoremas con fecha Lean** · {dated_z} repositorios con fecha de publicación de Zenodo según DataCite.
+
+Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
+
+First Lean evidence uses Git committer time, not a public release timestamp. See the chronology field in each theorem entry and the SQLite chronology table. Dates for shared Zenodo records apply to the whole collection.
 
 ## Theorem index / Índice por número
 
@@ -339,6 +419,7 @@ if __name__=='__main__':
         import shutil
         records=collect(read_old(),int(os.getenv('LIMIT','300')))
         zenodo(records)
+        histories(records)
         if Path('blocks').exists(): shutil.rmtree('blocks')
         render(records)
         assert read_old()==records
