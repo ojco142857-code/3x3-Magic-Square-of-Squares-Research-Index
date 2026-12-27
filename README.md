@@ -8,6 +8,14 @@ Research on 3×3 magic squares of distinct perfect squares, prime factors of the
 
 Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro representa un repositorio. Para citar un teorema, consulte el enunciado, las hipótesis y el DOI en la fuente original.
 
+## Chronology / Cronología
+
+**136 de 136 teoremas con fecha Lean** · 109 repositorios con fecha de publicación de Zenodo según DataCite.
+
+Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
+
+First Lean evidence uses Git committer time, not a public release timestamp. See the chronology field in each theorem entry and the SQLite chronology table. Dates for shared Zenodo records apply to the whole collection.
+
 ## Theorem index / Índice por número
 
 [1–1201](blocks/theorems-00001.md) · [1213–1755](blocks/theorems-00002.md)
