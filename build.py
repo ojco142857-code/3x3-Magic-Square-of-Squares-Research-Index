@@ -1,0 +1,239 @@
+"""MILO public metadata catalog. Python 3.11+, standard library only."""
+import datetime as dt, json, os, re, sqlite3, sys, time
+from pathlib import Path
+from urllib.request import Request, urlopen
+from urllib.error import HTTPError
+from urllib.parse import quote
+from xml.etree import ElementTree as ET
+from email.utils import format_datetime
+from html import escape
+
+OWNER = 'ojco142857-code'
+REPO = OWNER + '/3x3-Magic-Square-of-Squares-Research-Index'
+HOME = 'https://github.com/' + REPO
+RAW = 'https://raw.githubusercontent.com/' + REPO + '/main/'
+AUTHOR = 'Guillermo Antonio Rojas Aviles'
+TITLE = 'MILO · 3×3 Magic Square of Squares Research Index'
+PAT = re.compile(r'MILO[-_]Theorem[-_](\d+)|3x3-Magic-Squares?-of-Squares.*?\b(N\d+)\b', re.I)
+TAGS = {'Lean 4':r'\.lean\b|lean ?4', 'elliptic curves':'elliptic|elíptica',
+        'infinite descent':'infinite descent|descenso infinito',
+        'modular obstructions':'modular|congruen', 'Diophantine equations':'diophant|diofánt',
+        'biprime centers':'biprime|biprimo', 'three prime factors':'triprime|three.prime|triprimo',
+        '7/9':'7/9','8/9':'8/9','9/9':'9/9'}
+
+def api(path, raw=False, optional=False):
+    headers = {'Authorization':'Bearer '+os.environ['GITHUB_TOKEN'],
+               'Accept':'application/vnd.github.raw+json' if raw else 'application/vnd.github+json'}
+    for i in range(4):
+        try:
+            with urlopen(Request('https://api.github.com/'+path,headers=headers),timeout=35) as f:
+                if int(f.headers.get('X-RateLimit-Remaining',5000)) < 15:
+                    raise RuntimeError('API reserve reached')
+                return f.read().decode('utf8','replace') if raw else json.load(f)
+        except HTTPError as e:
+            if optional and e.code in (404,409): return None
+            if e.code < 500 or i == 3: raise
+        except OSError:
+            if i == 3: raise
+        time.sleep(2**i)
+
+def inventory():
+    result = {}
+    page = 1
+    while True:
+        rows = api(f'users/{OWNER}/repos?type=owner&sort=full_name&direction=asc&per_page=100&page={page}')
+        for r in rows:
+            m = PAT.search(r['name'])
+            if m and not r['private'] and not r['fork'] and r['owner']['login']==OWNER:
+                result[str(r['id'])] = dict(name=r['name'],number=int(m[1]) if m[1] else m[2],
+                    url=r['html_url'],created=r['created_at'],pushed=r['pushed_at'],
+                    branch=r['default_branch'],description=r['description'] or '',keywords=r.get('topics',[]))
+        if len(rows)<100: break
+        page += 1
+    if not result: raise ValueError('Empty inventory')
+    return result
+
+def enrich(r):
+    base='repos/'+OWNER+'/'+r['name']
+    branch=quote(r['branch'],safe='')
+    tree=api(base+'/git/trees/'+branch+'?recursive=1',optional=True)
+    if not tree or tree.get('truncated'): raise ValueError('Incomplete tree')
+    src=r['url']+'/blob/'+branch+'/'
+    lean=[src+quote(x['path']) for x in tree['tree'] if x['path'].endswith('.lean') and x['type']=='blob']
+    body=api(base+'/readme?ref='+branch,True,True) or ''
+    heads=re.findall(r'^#+\s+(.+)$',body,re.M)
+    title=next((h for h in heads if re.search(r'\bTheorem\b|Magic Square',h,re.I)),None)
+    title=title or (heads or [r['name']])[0]
+    summary=''
+    for part in re.split(r'\n\s*\n',body):
+        if re.match(r'^(?:#+\s*|\*\*)?(?:Abstract|English summary)\b',part.strip(),re.I):
+            summary=re.sub(r'^[#* ]*(?:Abstract|English summary)[* :\n-]*','',part.strip(),flags=re.I)
+            if len(summary)>30: break
+    s=' '.join([title,r['description'],summary,' '.join(r['keywords'])])
+    tags=[k for k,v in TAGS.items() if re.search(v,s,re.I)]
+    if lean and 'Lean 4' not in tags: tags.append('Lean 4')
+    tags+=sorted(set(re.findall(r'\bN\d+\b',s.replace('_',''))))
+    return dict(title=title[:500],summary=' '.join(summary.split())[:650] or r['description'],
+        doi_mentions=sorted(set(re.findall(r'10\.5281/zenodo\.\d+',body,re.I))),
+        lean=lean,topics=tags,checked=dt.date.today().isoformat())
+
+def collect(old,limit):
+    inv=inventory()
+    if len(inv)<len(old)*0.9: raise ValueError('Unexpected inventory drop, review before publishing')
+    out={}
+    queue=[]
+    for key,r in inv.items():
+        prev=old.get(key,{})
+        same=all(prev.get(k)==v for k,v in r.items())
+        out[key]=dict(prev if same else {},**r)
+        if not same or not prev.get('checked') or os.getenv('AUDIT')=='true':
+            queue.append(key)
+    queue.sort(key=lambda k:(out[k].get('checked',''),-int(k)))
+    for key in queue[:limit]:
+        try: out[key].update(enrich(out[key]))
+        except ValueError: print('Pending tree:',out[key]['name'])
+    return out
+
+def write(path,data):
+    Path(path).parent.mkdir(parents=True,exist_ok=True)
+    Path(path).write_text(data if isinstance(data,str) else json.dumps(data,ensure_ascii=False,sort_keys=True)+'\n',encoding='utf8')
+
+def render(records):
+    import hashlib
+    rows=sorted(records.items(),key=lambda x:int(x[0]))
+    latest=sorted(records.values(),key=lambda r:r['created'],reverse=True)[:30]
+    pending=sum('checked' not in r for r in records.values())
+    topics={}
+    blocks=[]
+    db=sqlite3.connect(':memory:')
+    db.execute('CREATE TABLE catalog(id INTEGER PRIMARY KEY, number, name TEXT, url TEXT, metadata TEXT)')
+    db.execute('CREATE INDEX by_number ON catalog(number)')
+    for i in range(0,len(rows),100):
+        block=dict(rows[i:i+100])
+        name=f'blocks/{i//100+1:05}'
+        write(name+'.json',block)
+        md=['# MILO · '+str(i+1)+'–'+str(i+len(block)),'[Index](../README.md)']
+        for key,r in block.items():
+            db.execute('INSERT INTO catalog VALUES(?,?,?,?,?)',(int(key),r['number'],r['name'],r['url'],json.dumps(r,ensure_ascii=False)))
+            for t in r.get('topics',[]): topics.setdefault(t,[]).append(key)
+            md.append('### ['+r['name']+']('+r['url']+')')
+            md.append(escape(r.get('title',r['description'])))
+            if r.get('summary'): md.append(escape(r['summary']))
+            if r.get('doi_mentions'): md.append('DOI mentions · '+' · '.join('['+d+'](https://doi.org/'+d+')' for d in r['doi_mentions']))
+        write(name+'.md','\n\n'.join(md)+'\n')
+        blocks.append(dict(url=RAW+name+'.json',path=name+'.json',count=len(block),sha256=hashlib.sha256(Path(name+'.json').read_bytes()).hexdigest()))
+    assert db.execute('SELECT count(*) FROM catalog').fetchone()[0]==len(rows)
+    import gzip
+    data=gzip.compress(db.serialize(),compresslevel=5,mtime=0)
+    if len(data)>90000000: raise ValueError('Split database before publishing')
+    Path('catalog.db.gz').write_bytes(data)
+    db.close()
+    write('index.json',dict(author=AUTHOR,title=TITLE,count=len(rows),pending=pending,blocks=blocks,topics=RAW+'topics.json',latest=RAW+'latest.json'))
+    write('topics.json',topics)
+    write('latest.json',latest)
+    write('llms.txt',f'# {TITLE}\n\n> Public research metadata by {AUTHOR}. Follow blocks[].url in the JSON index. Cite original sources, check assumptions.\n\n- [Index]({RAW}index.json)\n- [Recent]({RAW}latest.json)\n- [Topics]({RAW}topics.json)\n')
+    write('CITATION.cff',f"""cff-version: 1.2.0
+message: "Cite individual theorems from their original sources."
+title: "{TITLE}"
+authors:
+  - family-names: Rojas Aviles
+    given-names: Guillermo Antonio
+    orcid: "https://orcid.org/0009-0006-4857-2093"
+repository-code: "{HOME}"
+""")
+    def add(node,k,v): ET.SubElement(node,k).text=v
+    rss=ET.Element('rss',version='2.0')
+    channel=ET.SubElement(rss,'channel')
+    atom=ET.Element('feed',xmlns='http://www.w3.org/2005/Atom')
+    add(atom,'id',HOME)
+    add(atom,'title',TITLE)
+    add(atom,'updated',latest[0]['created'])
+    add(ET.SubElement(atom,'author'),'name',AUTHOR)
+    ET.SubElement(atom,'link',href=RAW+'atom.xml',rel='self')
+    add(channel,'title',TITLE)
+    add(channel,'link',HOME)
+    add(channel,'description','Latest MILO repositories by creation date')
+    for r in latest:
+        item=ET.SubElement(channel,'item')
+        entry=ET.SubElement(atom,'entry')
+        for node in (item,entry): add(node,'title',r.get('title',r['name']))
+        add(item,'link',r['url'])
+        add(item,'guid',r['url'])
+        add(item,'pubDate',format_datetime(dt.datetime.fromisoformat(r['created'])))
+        add(entry,'id',r['url'])
+        add(entry,'updated',r['created'])
+        ET.SubElement(entry,'link',href=r['url'])
+    site=ET.Element('urlset',xmlns='http://www.sitemaps.org/schemas/sitemap/0.9')
+    for b in blocks: add(ET.SubElement(site,'url'),'loc',b['url'])
+    for file,node in [('feed',rss),('atom',atom),('sitemap',site)]:
+        ET.ElementTree(node).write(file+'.xml',encoding='utf-8',xml_declaration=True)
+        ET.parse(file+'.xml')
+    write('README.md',f"""# {TITLE}
+
+**{len(rows):,} public repositories** · {len(rows)-pending:,} scanned for source files · {pending:,} pending
+
+[Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
+
+Research on 3×3 magic squares of distinct perfect squares, prime factors of the center, modular obstructions and Lean 4 formalization. Each entry links to the author's original repository.
+
+Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro representa un repositorio. Para citar un teorema, consulte el enunciado, las hipótesis y el DOI en la fuente original.
+
+## Latest repositories / Últimos repositorios
+
+"""+'\n'.join('- '+r['created'][:10]+' · ['+r['name']+']('+r['url']+')' for r in latest[:10])+f"""
+
+## Full catalog / Catálogo por bloques
+
+Ordered by GitHub repository ID. Each link shows up to 100 records.
+
+"""+' · '.join(f"[{i*100+1}–{i*100+b['count']}]("+b['path'].replace('.json','.md')+')' for i,b in enumerate(blocks))+f"""
+
+## Machine access
+
+[JSON index]({RAW}index.json) · [Topics]({RAW}topics.json) · [Recent]({RAW}latest.json) · [RSS]({RAW}feed.xml) · [Atom]({RAW}atom.xml) · [llms.txt]({RAW}llms.txt) · [SQLite, gzip]({RAW}catalog.db.gz) · [Checksums]({RAW}manifest.json)
+
+Read index.json and fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM catalog WHERE number = 530. The sitemap lists raw block URLs for crawlers.
+
+Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N or 3x3-Magic-Squares-of-Squares…N followed by digits. DOI mentions include references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
+
+GitHub Actions checks inventory every six hours and rotates through older records on Sundays. Only changed or pending records need detailed requests during normal runs. A failed build leaves the published commit intact.
+""")
+    files=['index.json','topics.json','latest.json','catalog.db.gz','feed.xml','atom.xml','sitemap.xml','llms.txt','README.md','CITATION.cff']+list(map(str,Path('blocks').glob('*')))
+    write('manifest.json',{f:hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in sorted(files)})
+    print(len(rows),'records',pending,'pending',len(blocks),'blocks',len(data),'database bytes')
+
+def read_old():
+    import hashlib
+    old={}
+    if Path('index.json').exists():
+        idx=json.loads(Path('index.json').read_text())
+        for b in idx['blocks']:
+            raw=Path(b['path']).read_bytes()
+            assert hashlib.sha256(raw).hexdigest()==b['sha256']
+            old.update(json.loads(raw))
+        assert len(old)==idx['count']
+    return old
+
+if __name__=='__main__':
+    if len(sys.argv)>1:
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            os.chdir(tmp)
+            n=int(sys.argv[1])
+            mock={str(i):dict(number=i,name=f'MILO-Theorem-{i}',url=f'https://github.com/example/test-{i}',created='2026-01-01T00:00:00Z',checked='2026-01-01',description='a & b',topics=['Lean 4'],summary='test '*100,lean=[f'https://github.com/example/test-{i}/blob/main/Test.lean']) for i in range(1,n+1)}
+            render(mock)
+            assert read_old()==mock
+            inventory=lambda:{k:{field:v[field] for field in ('number','name','url','created','description')} for k,v in mock.items()}
+            assert collect(mock,100)==mock
+            mock[str(n+1)]=dict(mock['1'],number=n+1,name='new')
+            enrich=lambda r:dict(checked='new')
+            updated=collect(read_old(),100)
+            assert len(updated)==n+1 and updated[str(n+1)]['checked']=='new'
+            render(updated)
+            assert read_old()==updated
+    else:
+        import shutil
+        records=collect(read_old(),int(os.getenv('LIMIT','300')))
+        if Path('blocks').exists(): shutil.rmtree('blocks')
+        render(records)
+        assert read_old()==records
