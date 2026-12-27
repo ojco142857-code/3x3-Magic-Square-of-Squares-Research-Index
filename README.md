@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**104 public repositories** · 104 scanned for source files · 0 pending · 104 linked to Zenodo
+**113 public repositories** · 113 scanned for source files · 0 pending · 113 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -25,7 +25,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–104](blocks/00002.md)
+[1–100](blocks/00001.md) · [101–113](blocks/00002.md)
 
 ## Machine access
 
@@ -33,6 +33,6 @@ Ordered by GitHub repository ID. Each link shows up to 100 records.
 
 Read index.json and fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM catalog WHERE number = 530. The sitemap lists raw block URLs for crawlers.
 
-Metadata comes from public non-fork repositories owned by ojco142857-code matching MILO-Theorem-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
+Metadata comes from public non-fork repositories owned by ojco142857-code matching MILO-Theorem-N, MILO-Teorema-N, MILO-Block-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
 
 GitHub Actions checks inventory every six hours and rotates through older records on Sundays. Only changed or pending records need detailed requests during normal runs. A failed build leaves the published commit intact.
