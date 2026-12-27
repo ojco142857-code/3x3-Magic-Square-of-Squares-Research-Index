@@ -150,6 +150,29 @@ def chronology(t):
         parts.append('[Zenodo · '+date+'](https://doi.org/'+doi+')')
     return '  \n'.join(parts)
 
+def fill_dates(records):
+    budget=40
+    for r in records.values():
+        for doi in r.get('zenodo',[]):
+            if doi in r.get('zenodo_dates',{}) or not re.fullmatch(r'10\.5281/zenodo\.\d+',doi): continue
+            if not budget: return
+            budget-=1
+            for url in ['https://api.datacite.org/dois/'+doi,'https://zenodo.org/api/records/'+doi.split('.')[-1]]:
+                try:
+                    with urlopen(Request(url,headers={'User-Agent':'MILO-Index/1.0 ('+HOME+')'}),timeout=10) as f:
+                        payload=json.load(f)
+                    if 'data' in payload:
+                        info=payload['data']['attributes']
+                        if info['doi'].lower()!=doi.lower(): continue
+                        date=next((d['date'] for d in info.get('dates') or [] if d.get('dateType')=='Issued'),None) or info.get('published','')
+                    else:
+                        if doi not in (payload.get('doi'),payload.get('conceptdoi')): continue
+                        date=payload['metadata']['publication_date']
+                    if re.fullmatch(r'\d{4}-\d\d-\d\d',date):
+                        r.setdefault('zenodo_dates',{})[doi]=date
+                        break
+                except (OSError,ValueError,KeyError,TypeError): pass
+
 def zenodo(records):
     # Match registered DOI metadata by exact repository URL. Never match on number alone.
     mapping={r['url'].lower():r for r in records.values()}
@@ -346,7 +369,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**{dated} de {len(ids)} teoremas con fecha Lean** · {dated_z} repositorios con fecha de publicación de Zenodo según DataCite.
+**{dated} de {len(ids)} teoremas con fecha Lean** · {dated_z} repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -419,6 +442,7 @@ if __name__=='__main__':
         import shutil
         records=collect(read_old(),int(os.getenv('LIMIT','300')))
         zenodo(records)
+        fill_dates(records)
         histories(records)
         if Path('blocks').exists(): shutil.rmtree('blocks')
         render(records)
