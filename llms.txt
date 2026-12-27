@@ -1,0 +1,7 @@
+# MILO · 3×3 Magic Square of Squares Research Index
+
+> Public research metadata by Guillermo Antonio Rojas Aviles. Follow blocks[].url in the JSON index. Cite original sources, check assumptions.
+
+- [Index](https://raw.githubusercontent.com/ojco142857-code/3x3-Magic-Square-of-Squares-Research-Index/main/index.json)
+- [Recent](https://raw.githubusercontent.com/ojco142857-code/3x3-Magic-Square-of-Squares-Research-Index/main/latest.json)
+- [Topics](https://raw.githubusercontent.com/ojco142857-code/3x3-Magic-Square-of-Squares-Research-Index/main/topics.json)

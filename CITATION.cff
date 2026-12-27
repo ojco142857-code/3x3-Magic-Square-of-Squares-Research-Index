@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Cite individual theorems from their original sources."
+title: "MILO · 3×3 Magic Square of Squares Research Index"
+authors:
+  - family-names: Rojas Aviles
+    given-names: Guillermo Antonio
+    orcid: "https://orcid.org/0009-0006-4857-2093"
+repository-code: "https://github.com/ojco142857-code/3x3-Magic-Square-of-Squares-Research-Index"
