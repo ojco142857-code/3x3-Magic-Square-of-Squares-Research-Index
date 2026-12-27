@@ -405,7 +405,8 @@ Colombia · 2026-12-09T15:48:05-05:00
 GitHub · 2026-12-09T21:30:37Z  
 [Primer registro Lean · 2026-12-09T21:31:46Z](https://github.com/ojco142857-code/MILO-Theorem-401-Primality-of-110977/commit/47051b828fb4651fe3109b3fd7726b805b4436bb)  
 Colombia · 2026-12-09T16:31:46-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-401-Primality-of-110977/blob/47051b828fb4651fe3109b3fd7726b805b4436bb/Teorema401Primalidad110977.lean#L19)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-401-Primality-of-110977/blob/47051b828fb4651fe3109b3fd7726b805b4436bb/Teorema401Primalidad110977.lean#L19)  
+[Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25024952)
 
 ## Theorem 420
 
@@ -568,7 +569,8 @@ Colombia · 2026-12-19T20:15:27-05:00
 GitHub · 2026-12-23T01:02:50Z  
 [Primer registro Lean · 2026-12-23T01:03:32Z](https://github.com/ojco142857-code/MILO-Theorem-595-Global-g_z-2-Reduction-in-c-2-identidad_reducida_gz_c2-/commit/9d1e3887c5ae906c8b160bec51e6a47bf0135788)  
 Colombia · 2026-12-22T20:03:32-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-595-Global-g_z-2-Reduction-in-c-2-identidad_reducida_gz_c2-/blob/9d1e3887c5ae906c8b160bec51e6a47bf0135788/Teorema595IdentidadReducidaGzC2.lean#L10)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-595-Global-g_z-2-Reduction-in-c-2-identidad_reducida_gz_c2-/blob/9d1e3887c5ae906c8b160bec51e6a47bf0135788/Teorema595IdentidadReducidaGzC2.lean#L10)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548319)
 
 ## Theorem 596
 
@@ -1061,7 +1063,8 @@ Colombia · 2026-12-19T20:09:16-05:00
 GitHub · 2026-12-23T00:52:48Z  
 [Primer registro Lean · 2026-12-23T00:53:48Z](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/commit/030705bb8b52db9226a17db8b8298324047198ec)  
 Colombia · 2026-12-22T19:53:48-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/blob/030705bb8b52db9226a17db8b8298324047198ec/Teorema1180No2MulSq61.lean#L9)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/blob/030705bb8b52db9226a17db8b8298324047198ec/Teorema1180No2MulSq61.lean#L9)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548213)
 
 ## Theorem 1181
 
@@ -1070,7 +1073,8 @@ Colombia · 2026-12-22T19:53:48-05:00
 GitHub · 2026-12-23T00:59:06Z  
 [Primer registro Lean · 2026-12-23T00:59:51Z](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/commit/d518a1984c1bead4a2aef0277450f0fcccd85873)  
 Colombia · 2026-12-22T19:59:51-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/blob/d518a1984c1bead4a2aef0277450f0fcccd85873/Teorema1181No2MulNsq73.lean#L9)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/blob/d518a1984c1bead4a2aef0277450f0fcccd85873/Teorema1181No2MulNsq73.lean#L9)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548261)
 
 ## Theorem 1200
 
