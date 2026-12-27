@@ -77,6 +77,48 @@ def enrich(r):
         doi_mentions=sorted(set(re.findall(r'10\.5281/zenodo\.\d+',body,re.I))),
         lean=lean,topics=tags,checked=dt.date.today().isoformat())
 
+def zenodo(records):
+    # Match registered DOI metadata by exact repository URL. Never match on number alone.
+    mapping={r['url'].lower():r for r in records.values()}
+    endpoint='https://api.datacite.org/dois?page[size]=250&query='
+    q='prefix:10.5281 AND (relatedIdentifiers.relatedIdentifier:*ojco142857* OR creators.nameIdentifiers.nameIdentifier:*0009-0006-4857-2093*)'
+    url=endpoint+quote(q)
+    try:
+        for _ in range(50):
+            if not url or not url.startswith('https://api.datacite.org/'): break
+            with urlopen(Request(url,headers={'User-Agent':'MILO-Index/1.0 ('+HOME+')'}),timeout=25) as f:
+                page=json.load(f)
+            for item in page['data']:
+                info=item['attributes']
+                doi=info['doi']
+                if not re.fullmatch(r'10\.5281/zenodo\.\d+',doi): continue
+                for ref in info.get('relatedIdentifiers') or []:
+                    if ref.get('relationType') not in ('IsSupplementTo','IsIdenticalTo','IsDerivedFrom','IsVersionOf'): continue
+                    target=ref.get('relatedIdentifier','').lower().split('/tree/')[0].rstrip('/').removesuffix('.git')
+                    if target in mapping:
+                        r=mapping[target]
+                        r['zenodo']=sorted(set(r.get('zenodo',[])+[doi]))
+            url=page.get('links',{}).get('next')
+    except (OSError,KeyError,ValueError,TypeError) as e:
+        print('DataCite unavailable:',str(e)[:100])
+    # The Zenodo badge is keyed by the stable numeric repository ID.
+    budget=150
+    for key,r in records.items():
+        if r.get('zenodo') or not budget: continue
+        budget-=1
+        try:
+            with urlopen('https://zenodo.org/badge/'+str(int(key))+'.svg',timeout=8) as f:
+                badge=f.read(50000).decode('utf8','replace')
+            match=re.search(r'10\.5281/zenodo\.\d+',badge)
+            if match: r['zenodo']=[match[0]]
+        except HTTPError as e:
+            if e.code!=404:
+                print('Zenodo badge response',e.code)
+                break
+        except OSError: break
+        time.sleep(1)
+    print('Repositories linked to Zenodo:',sum(bool(r.get('zenodo')) for r in records.values()))
+
 def collect(old,limit):
     inv=inventory()
     if len(inv)<len(old)*0.9: raise ValueError('Unexpected inventory drop, review before publishing')
@@ -86,6 +128,7 @@ def collect(old,limit):
         prev=old.get(key,{})
         same=all(prev.get(k)==v for k,v in r.items())
         out[key]=dict(prev if same else {},**r)
+        if prev.get('zenodo'): out[key]['zenodo']=prev['zenodo']
         if not same or not prev.get('checked') or os.getenv('AUDIT')=='true':
             queue.append(key)
     queue.sort(key=lambda k:(out[k].get('checked',''),-int(k)))
@@ -119,6 +162,7 @@ def render(records):
             md.append('### ['+r['name']+']('+r['url']+')')
             md.append(escape(r.get('title',r['description'])))
             if r.get('summary'): md.append(escape(r['summary']))
+            if r.get('zenodo'): md.append('Zenodo · '+' · '.join('['+d+'](https://doi.org/'+d+')' for d in r['zenodo']))
             if r.get('doi_mentions'): md.append('DOI mentions · '+' · '.join('['+d+'](https://doi.org/'+d+')' for d in r['doi_mentions']))
         write(name+'.md','\n\n'.join(md)+'\n')
         blocks.append(dict(url=RAW+name+'.json',path=name+'.json',count=len(block),sha256=hashlib.sha256(Path(name+'.json').read_bytes()).hexdigest()))
@@ -170,7 +214,7 @@ repository-code: "{HOME}"
         ET.parse(file+'.xml')
     write('README.md',f"""# {TITLE}
 
-**{len(rows):,} public repositories** · {len(rows)-pending:,} scanned for source files · {pending:,} pending
+**{len(rows):,} public repositories** · {len(rows)-pending:,} scanned for source files · {pending:,} pending · {sum(bool(r.get("zenodo")) for r in records.values())} linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -194,7 +238,7 @@ Ordered by GitHub repository ID. Each link shows up to 100 records.
 
 Read index.json and fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM catalog WHERE number = 530. The sitemap lists raw block URLs for crawlers.
 
-Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N or 3x3-Magic-Squares-of-Squares…N followed by digits. DOI mentions include references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
+Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
 
 GitHub Actions checks inventory every six hours and rotates through older records on Sundays. Only changed or pending records need detailed requests during normal runs. A failed build leaves the published commit intact.
 """)
@@ -234,6 +278,7 @@ if __name__=='__main__':
     else:
         import shutil
         records=collect(read_old(),int(os.getenv('LIMIT','300')))
+        zenodo(records)
         if Path('blocks').exists(): shutil.rmtree('blocks')
         render(records)
         assert read_old()==records
