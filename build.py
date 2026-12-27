@@ -54,6 +54,16 @@ def inventory():
     if not result: raise ValueError('Empty inventory')
     return result
 
+def block_entries(body,code,url):
+    ids=[int(n) for n in re.findall(r'#(\d+)',body.splitlines()[0])]
+    names=dict((int(n),name) for n,name in re.findall(
+        r'(?:\|\s*\d+\s*\|\s*|\d+\.\s+\*\*Teorema\s+)\x60#(\d+)\x60(?:\s*\|\s*|\s+\()\x60([^\x60]+)\x60',body))
+    lines={m[1]:i for i,line in enumerate(code.splitlines(),1)
+           if (m:=re.match(r'\s*theorem\s+(\S+)',line))}
+    if len(ids)!=9 or len(set(ids))!=9 or any(names.get(n) not in lines for n in ids):
+        raise RuntimeError('Check nine theorem IDs and Lean declarations: '+url)
+    return [dict(number=n,declaration=names[n],source=url+'#L'+str(lines[names[n]])) for n in ids]
+
 def enrich(r):
     base='repos/'+OWNER+'/'+r['name']
     branch=quote(r['branch'],safe='')
@@ -62,6 +72,10 @@ def enrich(r):
     src=r['url']+'/blob/'+branch+'/'
     lean=[src+quote(x['path']) for x in tree['tree'] if x['path'].endswith('.lean') and x['type']=='blob']
     body=api(base+'/readme?ref='+branch,True,True) or ''
+    if r['kind']=='block':
+        path=next(x['path'] for x in tree['tree'] if re.fullmatch(r'Bloque\d+MILO\.lean',x['path'],re.I))
+        code=api(base+'/contents/'+quote(path)+'?ref='+branch,True)
+        r['members']=block_entries(body,code,src+quote(path))
     heads=re.findall(r'^#+\s+(.+)$',body,re.M)
     title=next((h for h in heads if re.search(r'\bTheorem\b|Magic Square',h,re.I)),None)
     title=title or (heads or [r['name']])[0]
@@ -130,7 +144,7 @@ def collect(old,limit):
         same=all(prev.get(k,v if k=='kind' else None)==v for k,v in r.items())
         out[key]=dict(prev if same else {},**r)
         if prev.get('zenodo'): out[key]['zenodo']=prev['zenodo']
-        if not same or not prev.get('checked') or os.getenv('AUDIT')=='true':
+        if (r.get("kind")=="block" and not prev.get("members")) or not same or not prev.get('checked') or os.getenv('AUDIT')=='true':
             queue.append(key)
     queue.sort(key=lambda k:(out[k].get('checked',''),-int(k)))
     for key in queue[:limit]:
@@ -169,14 +183,49 @@ def render(records):
         blocks.append(dict(url=RAW+name+'.json',path=name+'.json',count=len(block),sha256=hashlib.sha256(Path(name+'.json').read_bytes()).hexdigest()))
     assert db.execute('SELECT count(*) FROM catalog').fetchone()[0]==len(rows)
     import gzip
+    by_id={}
+    groups=[]
+    db.execute('CREATE TABLE theorems(number INTEGER, repository_id INTEGER, declaration TEXT, source TEXT, PRIMARY KEY(number,repository_id))')
+    for key,r in rows:
+        members=r.get('members',[])
+        if isinstance(r['number'],int):
+            members=[dict(number=r['number'],source=r['url'])]
+        if r.get('kind')=='block':
+            groups.append((r,members))
+        for member in members:
+            n=member['number']
+            ref=dict(repository_id=key,repository=r['url'],collection=r['number'],**member)
+            by_id.setdefault(n,[]).append(ref)
+            db.execute('INSERT INTO theorems VALUES(?,?,?,?)',(n,int(key),member.get('declaration'),member['source']))
+    pages=[]
+    ids=sorted(by_id)
+    for start in range(0,len(ids),100):
+        subset=ids[start:start+100]
+        path='blocks/theorems-'+str(start//100+1).zfill(5)
+        label=str(subset[0])+'–'+str(subset[-1])
+        pages.append(dict(first=subset[0],last=subset[-1],count=len(subset),url=RAW+path+'.json',markdown=path+'.md'))
+        write(path+'.json',{n:by_id[n] for n in subset})
+        listing=['# MILO · '+label,'[Index](../README.md)']
+        for n in subset:
+            listing.append('## Theorem '+str(n))
+            for ref in by_id[n]:
+                r=records[ref['repository_id']]
+                if 'declaration' in ref:
+                    listing.append('['+r['number']+']('+r['url']+') · [Lean '+chr(96)+ref['declaration']+chr(96)+']('+ref['source']+')')
+                else:
+                    listing.append('['+r['name']+']('+r['url']+') · '+escape(r.get('title') or r['description']))
+        write(path+'.md','\n\n'.join(listing)+'\n')
+    group_md=[]
+    for r,members in groups:
+        group_md.append('**['+r['number']+']('+r['url']+') · '+str(len(members))+' teoremas**  \n'+' · '.join('[#'+str(m['number'])+']('+m['source']+')' for m in members))
     data=gzip.compress(db.serialize(),compresslevel=5,mtime=0)
     if len(data)>90000000: raise ValueError('Split database before publishing')
     Path('catalog.db.gz').write_bytes(data)
     db.close()
-    write('index.json',dict(author=AUTHOR,title=TITLE,count=len(rows),pending=pending,blocks=blocks,topics=RAW+'topics.json',latest=RAW+'latest.json'))
+    write('index.json',dict(author=AUTHOR,title=TITLE,theorem_count=len(ids),theorem_pages=pages,count=len(rows),pending=pending,blocks=blocks,topics=RAW+'topics.json',latest=RAW+'latest.json'))
     write('topics.json',topics)
     write('latest.json',latest)
-    write('llms.txt',f'# {TITLE}\n\n> Public research metadata by {AUTHOR}. Follow blocks[].url in the JSON index. Cite original sources, check assumptions.\n\n- [Index]({RAW}index.json)\n- [Recent]({RAW}latest.json)\n- [Topics]({RAW}topics.json)\n')
+    write('llms.txt',f'# {TITLE}\n\n> Public research metadata by {AUTHOR}. Follow theorem_pages[].url for individual theorems and blocks[].url in the JSON index. Cite original sources, check assumptions.\n\n- [Index]({RAW}index.json)\n- [Recent]({RAW}latest.json)\n- [Topics]({RAW}topics.json)\n')
     write('CITATION.cff',f"""cff-version: 1.2.0
 message: "Cite individual theorems from their original sources."
 title: "{TITLE}"
@@ -215,7 +264,7 @@ repository-code: "{HOME}"
         ET.parse(file+'.xml')
     write('README.md',f"""# {TITLE}
 
-**{len(rows):,} public repositories** · {len(rows)-pending:,} scanned for source files · {pending:,} pending · {sum(bool(r.get("zenodo")) for r in records.values())} linked to Zenodo
+**{len(ids):,} distinct numbered theorems / teoremas numerados distintos** · **{len(rows):,} public repositories** · {len(rows)-pending:,} scanned for source files · {pending:,} pending · {sum(bool(r.get("zenodo")) for r in records.values())} linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -223,11 +272,21 @@ Research on 3×3 magic squares of distinct perfect squares, prime factors of the
 
 Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro representa un repositorio. Para citar un teorema, consulte el enunciado, las hipótesis y el DOI en la fuente original.
 
+## Theorem index / Índice por número
+
+"""+' · '.join('['+str(p['first'])+'–'+str(p['last'])+']('+p['markdown']+')' for p in pages)+"""
+
+## MILO blocks / Teoremas por bloque
+
+Cada número abre la declaración Lean. El índice cuenta cada número una vez y conserva sus fuentes. Las series como N2 se registran aparte.
+
+"""+'\n\n'.join(group_md)+"""
+
 ## Latest repositories / Últimos repositorios
 
 """+'\n'.join('- '+r['created'][:10]+' · ['+r['name']+']('+r['url']+')' for r in latest[:10])+f"""
 
-## Full catalog / Catálogo por bloques
+## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
@@ -237,7 +296,7 @@ Ordered by GitHub repository ID. Each link shows up to 100 records.
 
 [JSON index]({RAW}index.json) · [Topics]({RAW}topics.json) · [Recent]({RAW}latest.json) · [RSS]({RAW}feed.xml) · [Atom]({RAW}atom.xml) · [llms.txt]({RAW}llms.txt) · [SQLite, gzip]({RAW}catalog.db.gz) · [Checksums]({RAW}manifest.json)
 
-Read index.json and fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM catalog WHERE number = 530. The sitemap lists raw block URLs for crawlers.
+Read theorem_pages[].url in index.json for individual theorem IDs and sources. For repositories fetch each blocks[].url. Each JSON object maps GitHub IDs to records. Topic lists use the same IDs. After decompression query SQLite with SELECT * FROM theorems WHERE number = 1366. The sitemap lists raw block URLs for crawlers.
 
 Metadata comes from public non-fork repositories owned by {OWNER} matching MILO-Theorem-N, MILO-Teorema-N, MILO-Block-N or 3x3-Magic-Squares-of-Squares…N followed by digits. The zenodo field uses DataCite repository links or Zenodo badges by repository ID. DOI mentions in README files may include unrelated references. Titles and abstracts are extracted when available. Topics are heuristic. Lean links indicate files, not proof verification. Missing checked dates indicate pending enrichment.
 
