@@ -1,6 +1,19 @@
-# MILO · 1213–1755
+# MILO · 1201–1755
 
 [Index](../README.md)
+
+## Theorem 1201
+
+[MILO-Theorem-1201-CRT14739-Filter-P97](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97) · Certified structural extension (Engines 1–5 and Master Theorem)
+
+GitHub · 2026-12-24T00:14:09Z  
+[Primer registro Lean · 2026-12-24T00:14:49Z](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97/commit/78e79fbbc7a7613135d0da729e4d8d72a7277269)  
+Colombia · 2026-12-23T19:14:49-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97/blob/78e79fbbc7a7613135d0da729e4d8d72a7277269/Teorema1201CRT14739P97.lean#L41)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584749)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584750)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697379)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697380)
 
 ## Theorem 1213
 
@@ -11,7 +24,9 @@ GitHub · 2026-12-27T03:24:12Z
 Colombia · 2026-12-26T22:24:55-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1213-Prime-Ladder-113-197/blob/22c3f033750c2275272db5d5453b7c095b4fc49f/Teorema1213EscaleraDPrima113A197.lean#L18)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674511)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674512)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674512)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697385)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697386)
 
 ## Theorem 1267
 
@@ -33,7 +48,9 @@ GitHub · 2026-12-21T02:15:44Z
 Colombia · 2026-12-20T21:17:32-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1357-Hyperelliptic-Projection-of-SC1-morfismo_curva_hipereliptica_genero2_SC1-/blob/21a63adf38c49b231241c46935640b12ed7e8a74/Teorema1357MorfismoHipereliptica.lean#L14)  
 [Zenodo · 2026-12-21](https://doi.org/10.5281/zenodo.25469032)  
-[Zenodo · 2026-12-21](https://doi.org/10.5281/zenodo.25469033)
+[Zenodo · 2026-12-21](https://doi.org/10.5281/zenodo.25469033)  
+[Zenodo · 2026-12-21](https://doi.org/10.5281/zenodo.25697396)  
+[Zenodo · 2026-12-21](https://doi.org/10.5281/zenodo.25697397)
 
 ## Theorem 1365
 
@@ -44,7 +61,9 @@ GitHub · 2026-12-20T19:36:40Z
 Colombia · 2026-12-20T14:37:22-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1365-Algebraic-Closure-of-Even-k_p-in-SC10-Branch-cierre_SC10_sp_neg_kp_par-/blob/fd63f0a472e291ec686ff480a3f11a232dcdcd60/Teorema1365CierreSC10KpPar.lean#L20)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461484)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461485)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461485)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697407)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697408)
 
 ## Theorem 1366
 
@@ -121,7 +140,9 @@ GitHub · 2026-12-22T03:32:42Z
 Colombia · 2026-12-21T22:33:25-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1375-Mod-9-Exponent-Filter-in-SC10-filtro-/blob/f5a3bc9f13bd680ef940c212ec77cfae15439d72/Teorema1375FiltroMod9.lean#L12)  
 [Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511978)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511979)
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511979)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697415)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697416)
 
 ## Theorem 1376
 
@@ -132,7 +153,9 @@ GitHub · 2026-12-23T00:23:40Z
 Colombia · 2026-12-22T19:24:26-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1376-Mod-6-Odd-Exponent-Class-in-SC10-clase_impar-/blob/559871e9c2db90934939c1f41472216a7a922d04/Teorema1376ClaseImparSC10.lean#L8)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547786)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547787)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547787)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697425)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697426)
 
 ## Theorem 1395
 
@@ -143,7 +166,9 @@ GitHub · 2026-12-23T22:53:42Z
 Colombia · 2026-12-23T17:54:28-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1395-SC10-Mod-5-Quadratic-Filter/blob/213671bed37abcdd790ae1f83ec47331463c5089/Teorema1395Filtro5SC10.lean#L6)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583504)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583505)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583505)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697433)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697434)
 
 ## Theorem 1396
 
@@ -154,7 +179,9 @@ GitHub · 2026-12-23T23:49:22Z
 Colombia · 2026-12-23T18:50:25-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1396-SC10-Mod-324-Crossover/blob/064ccbf837708c8b6299e236d1c6bfb1e566a327/Teorema1396Cruce324SC10.lean#L8)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584447)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584448)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584448)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697444)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697445)
 
 ## Theorem 1408
 
@@ -165,7 +192,9 @@ GitHub · 2026-12-27T02:53:22Z
 Colombia · 2026-12-26T21:54:09-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1408-SC10-Mod-37-Obstruction/blob/6e6c980d61646e527e2e9d93054fc36d70739282/Teorema1408CierreTramoSC10Mod37.lean#L6)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25673957)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25673958)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25673958)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697455)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697456)
 
 ## Theorem 1498
 
@@ -233,6 +262,19 @@ Colombia · 2026-12-09T23:59:24-05:00
 [Zenodo · 2026-12-10](https://doi.org/10.5281/zenodo.25033654)  
 [Zenodo · 2026-12-10](https://doi.org/10.5281/zenodo.25033655)
 
+## Theorem 1547
+
+[MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support](https://github.com/ojco142857-code/MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support) · Teorema #1547 de MILO — Representación Cuadrática de la Clase Ponderada $2N^*$ en la Rama Negativa del Soporte Compuesto (`clase_cuadratica_compuesta`)
+
+GitHub · 2026-12-27T23:29:23Z  
+[Primer registro Lean · 2026-12-27T23:32:15Z](https://github.com/ojco142857-code/MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support/commit/28a123677c9df89fbe246d59f9549b0c4d543cf7)  
+Colombia · 2026-12-27T18:32:15-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support/blob/28a123677c9df89fbe246d59f9549b0c4d543cf7/Teorema1547ClaseCuadraticaCompuesta.lean#L12)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25700656)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25700657)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25701446)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25701447)
+
 ## Theorem 1552
 
 [MILO-Theorem-1552-Mod-5-Filters-Mod-32-Coupling-in-SC2345-c-1-](https://github.com/ojco142857-code/MILO-Theorem-1552-Mod-5-Filters-Mod-32-Coupling-in-SC2345-c-1-) · Teorema #1552 de MILO (`filtros_mod5_SC2345_y_acoplamiento_mod32_c1_8_159`) — Filtros exactos módulo $5$ en `#2–#5 SC` y cierre cruzado $\bmod\,5 \times \bmod\,32$
@@ -242,7 +284,9 @@ GitHub · 2026-12-20T20:29:48Z
 Colombia · 2026-12-20T15:31:08-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1552-Mod-5-Filters-Mod-32-Coupling-in-SC2345-c-1-/blob/7bbdfd4e74a43a35dbf3d8a7b3a8ac5025fac7fe/Teorema1552FiltrosMod5Mod32.lean#L24)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25462547)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25462548)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25462548)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697469)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697470)
 
 ## Theorem 1560
 
@@ -253,7 +297,9 @@ GitHub · 2026-12-20T19:18:49Z
 Colombia · 2026-12-20T14:19:36-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1560-Strip-Bounds-Norm-Forms-in-Z-sqrt-2d-c-2-/blob/758a46f31ac30cc2b11e826f809483faa86c9df6/Teorema1560HipotenusaNoCuadrada.lean#L14)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25460990)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25460991)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25460991)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697506)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697507)
 
 ## Theorem 1561
 
@@ -330,7 +376,9 @@ GitHub · 2026-12-23T03:17:19Z
 Colombia · 2026-12-22T22:18:10-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1570-d13-Mod-104-Filter/blob/784b01378e77dd016292822f6c89399f8f9db9f9/Teorema1570SaltoY13Mod104.lean#L35)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550758)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550759)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550759)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697532)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697533)
 
 ## Theorem 1571
 
@@ -341,7 +389,9 @@ GitHub · 2026-12-23T03:27:12Z
 Colombia · 2026-12-22T22:28:15-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1571-SubcasoA-Residual-Boxes/blob/d196082856fd759261c85d876c4c49bbf98c62bf/Teorema1571ColapsoCajasSubcasoA.lean#L43)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550996)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550997)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550997)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697545)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697546)
 
 ## Theorem 1590
 
@@ -374,7 +424,9 @@ GitHub · 2026-12-27T03:27:43Z
 Colombia · 2026-12-26T22:30:46-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1603-Gaussian-Projection-Exclusion/blob/013a2537decd81195d62a71aff3d301ace2baeb9/Teorema1603ExclusionDesdeProyeccion.lean#L12)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674792)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674793)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674793)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697555)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697556)
 
 ## Theorem 1747
 
@@ -385,7 +437,9 @@ GitHub · 2026-12-22T03:27:57Z
 Colombia · 2026-12-21T22:29:22-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1747-Forcing-Divisibility-by-3-from-Order-78-fuerza_tres-/blob/c699a1a2dfaeb4a0abf82729fdde6be8b82ca573/Teorema1747FuerzaTres.lean#L10)  
 [Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511891)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511892)
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511892)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697570)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697571)
 
 ## Theorem 1755
 

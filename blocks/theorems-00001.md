@@ -1,4 +1,4 @@
-# MILO · 1–1201
+# MILO · 1–1200
 
 [Index](../README.md)
 
@@ -77,7 +77,9 @@ GitHub · 2026-12-23T00:09:38Z
 Colombia · 2026-12-22T19:12:11-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-10-Center-via-Pair-Semisums-Milo.centro_de_pareja-/blob/fc6aff579ab4cf2efe6792b415bffc4cef97561a/Teorema10CentroDePareja.lean#L8)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547657)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547658)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547658)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696651)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696652)
 
 ## Theorem 11
 
@@ -88,7 +90,9 @@ GitHub · 2026-12-23T00:19:56Z
 Colombia · 2026-12-22T19:20:45-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-11-Vanishing-Roots-Mod-Inert-Primes-Milo.raices_nulas_mod_primo-/blob/38719030dce9afa92cfe243969105147a20a6902/Teorema11RaicesNulasModPrimo.lean#L8)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547710)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547711)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547711)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696722)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696723)
 
 ## Theorem 30
 
@@ -99,7 +103,9 @@ GitHub · 2026-12-23T22:59:56Z
 Colombia · 2026-12-23T18:01:01-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-30-Low-Branch-Sum-Bound/blob/d69b7b80b29385638dda23c5cc317a2c442a7333/Teorema30RamaBajaCotaSuma.lean#L6)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583585)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583586)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583586)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696733)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696734)
 
 ## Theorem 31
 
@@ -110,7 +116,9 @@ GitHub · 2026-12-23T23:53:58Z
 Colombia · 2026-12-23T18:54:56-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-31-Low-Branch-Bound-J/blob/e64185d5570ef2b288202d26b50753e9f3de334d/Teorema31RamaBajaCotaJ.lean#L7)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584497)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584498)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584498)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696746)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696747)
 
 ## Theorem 43
 
@@ -121,7 +129,9 @@ GitHub · 2026-12-27T02:59:33Z
 Colombia · 2026-12-26T22:00:12-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-43-Mixed-Axes-Valuation-Sum/blob/560a03c78c6ffdd336f82380fa8b2f75fecaab49/Teorema43SumaValoracionesPrimosDesiguales.lean#L5)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674050)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674051)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674051)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696758)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696759)
 
 ## Theorem 100
 
@@ -134,6 +144,17 @@ Colombia · 2026-12-11T18:17:08-05:00
 [Zenodo · 2026-12-11](https://doi.org/10.5281/zenodo.25108244)  
 [Zenodo · 2026-12-11](https://doi.org/10.5281/zenodo.25108245)
 
+## Theorem 182
+
+[MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference](https://github.com/ojco142857-code/MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference) · Teorema #182 de MILO — Extracción del Factor Completo $8 z^2 (3F + 2h)$ en la Diferencia de Cuadrados del Subcaso A (`filtro_diferencia`)
+
+GitHub · 2026-12-28T01:07:30Z  
+[Primer registro Lean · 2026-12-28T01:08:46Z](https://github.com/ojco142857-code/MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference/commit/58c1d8563f428d364d7ba3d7e27773d22b78abad)  
+Colombia · 2026-12-27T20:08:46-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference/blob/58c1d8563f428d364d7ba3d7e27773d22b78abad/Teorema182FiltroDiferencia.lean#L13)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25701890)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25701891)
+
 ## Theorem 187
 
 [MILO-Theorem-187-Quadratic-Window-Transfer-by-Divisors-of-n_-](https://github.com/ojco142857-code/MILO-Theorem-187-Quadratic-Window-Transfer-by-Divisors-of-n_-) · Teorema #187 de MILO (`ventana_por_divisor_de_n_star`) — Transferencia de la ventana cuadrática por divisores de $n_*$ y escalera óptima de cotas
@@ -143,7 +164,9 @@ GitHub · 2026-12-20T21:04:46Z
 Colombia · 2026-12-20T16:05:30-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-187-Quadratic-Window-Transfer-by-Divisors-of-n_-/blob/0d0691ebeaf16df2f3f648fe893f7a5b1389f9cc/Teorema187VentanaDivisorNStar.lean#L19)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463715)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463716)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463716)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696761)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696762)
 
 ## Theorem 195
 
@@ -154,7 +177,9 @@ GitHub · 2026-12-20T19:23:12Z
 Colombia · 2026-12-20T14:23:56-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-195-Local-Branch-Separation-Quadratic-Filter-ramas_incompatibles-/blob/670827af8b32dab0a4363198c7b316191ab35a94/Teorema195RamasIncompatibles.lean#L15)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461052)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461053)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461053)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696786)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696787)
 
 ## Theorem 196
 
@@ -231,7 +256,9 @@ GitHub · 2026-12-23T03:41:10Z
 Colombia · 2026-12-22T22:41:56-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-205-Period-191-Gaussian-Phase/blob/b29fd55e39324ff683978aa1d52ed469ffc79afc/Teorema205Period191.lean#L18)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551217)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551218)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551218)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696814)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696815)
 
 ## Theorem 206
 
@@ -242,7 +269,9 @@ GitHub · 2026-12-23T03:47:28Z
 Colombia · 2026-12-22T22:48:12-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-206-Mod-4-Reduction-Gaussian-Phase-h5-7/blob/796e6826aae27a03933a46d6f747df4b6d585c83/Teorema206Phase7.lean#L18)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551306)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551307)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25551307)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696821)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696822)
 
 ## Theorem 225
 
@@ -253,7 +282,9 @@ GitHub · 2026-12-23T23:44:49Z
 Colombia · 2026-12-23T18:45:42-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-225-Barrier-Constant-Mod-23/blob/f2d40ecda6657cdd5755974c7758f1d1bf47bf3a/Teorema225BarrierConstant.lean#L18)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584378)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584379)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584379)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696853)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696854)
 
 ## Theorem 226
 
@@ -264,7 +295,9 @@ GitHub · 2026-12-24T00:29:07Z
 Colombia · 2026-12-23T19:29:56-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-226-Barrier-Residues-Mod-23/blob/41c021efdb17636f45f6ec449e7b7b665b10f8d2/Teorema226BarrierResidues.lean#L26)  
 [Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584936)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584937)
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584937)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25696888)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25696889)
 
 ## Theorem 238
 
@@ -275,7 +308,9 @@ GitHub · 2026-12-27T03:38:17Z
 Colombia · 2026-12-26T22:39:09-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-238-Exact-Coeffs-Family-5a-17-661/blob/d208d07348dc36bda8054fd63789c75a3864f8c1/Teorema238ExactCoeffsValues.lean#L31)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674996)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674997)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674997)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25693263)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25693264)
 
 ## Theorem 250
 
@@ -417,7 +452,9 @@ GitHub · 2026-12-23T23:14:16Z
 Colombia · 2026-12-23T18:15:34-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-420-Gaussian-Coord-Reconstruction/blob/9fb8e203d104c1b2e52f4f68c4c25c9a801695f7/Teorema420DeRaices.lean#L8)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583856)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583857)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583857)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696896)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25696897)
 
 ## Theorem 421
 
@@ -428,7 +465,9 @@ GitHub · 2026-12-24T00:05:17Z
 Colombia · 2026-12-23T19:06:09-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-421-Projective-Jump-Period-8-Mod-191/blob/b8eae319a4bbc3be7b43d19b63322b4c544d9f53/Teorema421SaltoMod191.lean#L15)  
 [Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584631)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584632)
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584632)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25696946)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25696947)
 
 ## Theorem 433
 
@@ -439,7 +478,9 @@ GitHub · 2026-12-27T03:15:19Z
 Colombia · 2026-12-26T22:16:07-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-433-Family-3761-Mod-191-Closure/blob/c5ae9d526d45a374dd709ead9c07f8865bd44a24/Teorema433CierreCGe3Familia3761Mod191.lean#L35)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674300)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674301)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674301)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696993)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696994)
 
 ## Theorem 440
 
@@ -483,7 +524,9 @@ GitHub · 2026-12-20T21:48:21Z
 Colombia · 2026-12-20T16:49:12-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-577-Position-I-Double-Central-Closure-c-1-/blob/2e0382513a5ceb3ed258e88d77580f568edb15ea/Teorema577CierrePosIDobleCentral.lean#L20)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464598)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464599)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464599)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696998)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25696999)
 
 ## Theorem 585
 
@@ -494,7 +537,9 @@ GitHub · 2026-12-20T19:29:48Z
 Colombia · 2026-12-20T14:30:41-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-585-Global-Polynomial-Identity-Mod-A_1-in-c-2-identidad_global_mod_A1_c2-/blob/ef2678fae7112085f91def101b6d5c97523c0b5c/Teorema585IdentidadGlobalA1C2.lean#L13)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461254)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461255)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461255)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697012)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697013)
 
 ## Theorem 586
 
@@ -570,7 +615,9 @@ GitHub · 2026-12-23T01:02:50Z
 [Primer registro Lean · 2026-12-23T01:03:32Z](https://github.com/ojco142857-code/MILO-Theorem-595-Global-g_z-2-Reduction-in-c-2-identidad_reducida_gz_c2-/commit/9d1e3887c5ae906c8b160bec51e6a47bf0135788)  
 Colombia · 2026-12-22T20:03:32-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-595-Global-g_z-2-Reduction-in-c-2-identidad_reducida_gz_c2-/blob/9d1e3887c5ae906c8b160bec51e6a47bf0135788/Teorema595IdentidadReducidaGzC2.lean#L10)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548319)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548319)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701604)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701605)
 
 ## Theorem 596
 
@@ -581,7 +628,9 @@ GitHub · 2026-12-23T03:23:18Z
 Colombia · 2026-12-22T22:24:03-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-596-Reinforced-Bound-P-gz-c2/blob/176c8de3f4c8108a06a4debabec9a2c7f220679a/Teorema596CotaReforzadaPGzC2.lean#L13)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550890)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550891)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25550891)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697024)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697025)
 
 ## Theorem 615
 
@@ -592,7 +641,9 @@ GitHub · 2026-12-23T23:40:07Z
 Colombia · 2026-12-23T18:41:03-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-615-Unified-Pythagorean-Bound-c2/blob/87f944aadfa020a375f9ddd994c364d0c55029ed/Teorema615CotaF4GQW.lean#L11)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584323)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584324)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584324)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697029)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697030)
 
 ## Theorem 616
 
@@ -603,7 +654,9 @@ GitHub · 2026-12-24T00:20:40Z
 Colombia · 2026-12-23T19:21:50-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-616-Bilateral-Bound-W0GZ4-c2/blob/372228f8340e983bd32b72e56223233440749ce2/Teorema616CotaW0GZ4C2.lean#L10)  
 [Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584826)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584827)
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584827)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697038)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697039)
 
 ## Theorem 628
 
@@ -647,7 +700,9 @@ GitHub · 2026-12-22T03:22:07Z
 Colombia · 2026-12-21T22:23:14-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-772-Congruence-Propagation-Mod-M-in-c-1-propagacion_suma_c1_8_42-/blob/ebd2eb1c7ffba5ceaa112812336d42c2123152f4/Teorema772PropagacionSumaC1.lean#L13)  
 [Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511786)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511787)
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511787)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697048)  
+[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697049)
 
 ## Theorem 780
 
@@ -735,7 +790,9 @@ GitHub · 2026-12-23T00:43:39Z
 Colombia · 2026-12-22T19:44:28-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-790-Universal-Impossibility-of-Sistema153-no_solucion_sistema153_universal-/blob/8c24e12ca93a429d07f93a1546121333cae6fc5b/Teorema790Sistema153Universal.lean#L20)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548058)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548059)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548059)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697056)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697057)
 
 ## Theorem 791
 
@@ -746,7 +803,9 @@ GitHub · 2026-12-23T00:47:41Z
 Colombia · 2026-12-22T19:48:47-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-791-Impossibility-of-Scale-F-841-in-Sistema153-no_solucion_F_841_en_153-/blob/0e400e95daef6fc7c77e8f73282014cad8068e71/Teorema791F841En153.lean#L20)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548110)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548111)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548111)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697079)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697080)
 
 ## Theorem 810
 
@@ -757,7 +816,9 @@ GitHub · 2026-12-23T23:19:06Z
 Colombia · 2026-12-23T18:19:55-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-810-Elliptic-Reduction-N17-mG145/blob/1e18d192e963b7b98f5d4e2b427e73449da2f4af/Teorema810ReduccionETriple.lean#L9)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583952)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583953)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583953)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697137)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697138)
 
 ## Theorem 811
 
@@ -768,7 +829,9 @@ GitHub · 2026-12-24T00:09:55Z
 Colombia · 2026-12-23T19:10:47-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-811-Diff-Squares-ETriple-Parity/blob/7a6dfe1eedc1bb9c3285c5b70c1916cfc8646d49/Teorema811DiferenciaCuadradosETriple.lean#L8)  
 [Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584674)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584675)
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584675)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697149)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697150)
 
 ## Theorem 823
 
@@ -779,7 +842,9 @@ GitHub · 2026-12-27T03:20:58Z
 Colombia · 2026-12-26T22:21:41-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-823-Quartic-Barrier-mG145/blob/dc113ae057c373a768f2c0f6f8dc7592decc7a80/Teorema823CierreIncondicionalMG145.lean#L5)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674395)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674396)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674396)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697198)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697199)
 
 ## Theorem 871
 
@@ -812,7 +877,9 @@ GitHub · 2026-12-20T21:52:01Z
 Colombia · 2026-12-20T16:52:44-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-967-Coprimality-Obstruction-on-6M-Witnesses-testigo_no_coprimo_6M-/blob/2a4c937566a4637efb4526eb96cb47a28ab40f01/Teorema967TestigoNoCoprimo6M.lean#L20)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464657)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464658)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25464658)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697213)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697214)
 
 ## Theorem 975
 
@@ -823,7 +890,9 @@ GitHub · 2026-12-20T19:33:10Z
 Colombia · 2026-12-20T14:33:51-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-975-Formula-1-Block-77..87-Diophantine-Closure-f1_08-/blob/4fa8f138555d4e5e327e411cd343bdcbab4eac63/Teorema975BloqueF108.lean#L115)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461357)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461358)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461358)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697222)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697223)
 
 ## Theorem 976
 
@@ -900,7 +969,9 @@ GitHub · 2026-12-23T00:28:31Z
 Colombia · 2026-12-22T19:31:42-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-985-Formula-1-Block-180..189-Closure-f1_18-/blob/1b01c668870a22dd86335f1b905308b035dbe18c/Teorema985BloqueF1_18.lean#L102)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547863)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547864)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547864)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697227)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697228)
 
 ## Theorem 986
 
@@ -911,7 +982,9 @@ GitHub · 2026-12-23T00:34:28Z
 Colombia · 2026-12-22T19:35:27-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-986-Formula-1-Block-190..199-Closure-f1_19-/blob/69a3e296861838e7b5183e98f31bc1a5f7fb3c4e/Teorema986BloqueF1_19.lean#L102)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547958)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547959)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547959)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697239)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697240)
 
 ## Theorem 1005
 
@@ -922,7 +995,9 @@ GitHub · 2026-12-23T23:06:41Z
 Colombia · 2026-12-23T18:09:09-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1005-Mod-5-Obstruction-Subcase-C/blob/974f7283b067ed1a87e0729b296a22b68d4a1588/Teorema1005ObstruccionMod5SubcasoC.lean#L7)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583741)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583742)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583742)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697282)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697283)
 
 ## Theorem 1006
 
@@ -933,7 +1008,9 @@ GitHub · 2026-12-23T23:59:36Z
 Colombia · 2026-12-23T19:00:46-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1006-Mod-13-Obstruction-Subcase-C/blob/44c5c04b84ca619091e70e053d3643308bd55356/Teorema1006ObstruccionMod13SubcasoC.lean#L8)  
 [Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584567)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584568)
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584568)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697316)  
+[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25697317)
 
 ## Theorem 1018
 
@@ -944,7 +1021,9 @@ GitHub · 2026-12-27T03:08:29Z
 Colombia · 2026-12-26T22:11:24-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1018-Pythagorean-Classification-mG17/blob/9e54a9629c61d608bc95be2a514d19f10811cacf/Teorema1018ClasificacionGHasta125287.lean#L5)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674196)  
-[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674197)
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674197)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697333)  
+[Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697334)
 
 ## Theorem 1046
 
@@ -977,7 +1056,9 @@ GitHub · 2026-12-20T21:11:37Z
 Colombia · 2026-12-20T16:12:22-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-/blob/632a94d30da1e55bb3e926aef4d9f70000760697/Teorema1162Tramo211.lean#L32)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463851)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463852)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463852)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697347)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697348)
 
 ## Theorem 1170
 
@@ -988,7 +1069,9 @@ GitHub · 2026-12-20T19:26:55Z
 Colombia · 2026-12-20T14:27:38-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1170-Algebraic-Closure-of-m0-9-Up-to-150M-and-5B/blob/ca5abab3b38758b6ce8df889007ed0d0fe7c8aa1/Teorema1170CierreM0Nueve150M5B.lean#L13)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461141)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461142)
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461142)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697356)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697357)
 
 ## Theorem 1171
 
@@ -1064,7 +1147,9 @@ GitHub · 2026-12-23T00:52:48Z
 [Primer registro Lean · 2026-12-23T00:53:48Z](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/commit/030705bb8b52db9226a17db8b8298324047198ec)  
 Colombia · 2026-12-22T19:53:48-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/blob/030705bb8b52db9226a17db8b8298324047198ec/Teorema1180No2MulSq61.lean#L9)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548213)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548213)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701600)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701601)
 
 ## Theorem 1181
 
@@ -1074,7 +1159,9 @@ GitHub · 2026-12-23T00:59:06Z
 [Primer registro Lean · 2026-12-23T00:59:51Z](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/commit/d518a1984c1bead4a2aef0277450f0fcccd85873)  
 Colombia · 2026-12-22T19:59:51-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/blob/d518a1984c1bead4a2aef0277450f0fcccd85873/Teorema1181No2MulNsq73.lean#L9)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548261)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548261)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701591)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701592)
 
 ## Theorem 1200
 
@@ -1085,15 +1172,6 @@ GitHub · 2026-12-23T23:34:32Z
 Colombia · 2026-12-23T18:35:31-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73/blob/51b4508417b9d20559880e76bc79783e9fb3f24d/Teorema1200CRT14739P73.lean#L41)  
 [Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584227)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584228)
-
-## Theorem 1201
-
-[MILO-Theorem-1201-CRT14739-Filter-P97](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97) · Certified structural extension (Engines 1–5 and Master Theorem)
-
-GitHub · 2026-12-24T00:14:09Z  
-[Primer registro Lean · 2026-12-24T00:14:49Z](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97/commit/78e79fbbc7a7613135d0da729e4d8d72a7277269)  
-Colombia · 2026-12-23T19:14:49-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1201-CRT14739-Filter-P97/blob/78e79fbbc7a7613135d0da729e4d8d72a7277269/Teorema1201CRT14739P97.lean#L41)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584749)  
-[Zenodo · 2026-12-24](https://doi.org/10.5281/zenodo.25584750)
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584228)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697366)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697367)
