@@ -1,6 +1,54 @@
-# MILO · 1201–1755
+# MILO · 1176–1755
 
 [Index](../README.md)
+
+## Theorem 1176
+
+[MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder) · Teorema #1176 de MILO — Obstrucción Cuadrática Universal para Primos Divisores de `G` en `m_0 = 9` (`obstruccion_cuadratica_primo_divide_G_m0_nueve`)
+
+GitHub · 2026-12-20T01:08:11Z  
+[Primer registro Lean · 2026-12-20T01:09:16Z](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder/commit/31b0d76f6706abde94118a3ee909f57b4b8260f8)  
+Colombia · 2026-12-19T20:09:16-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder/blob/31b0d76f6706abde94118a3ee909f57b4b8260f8/Teorema1176ObstruccionM0Nueve.lean#L10)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25434567)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25434568)
+
+## Theorem 1180
+
+[MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-) · Statement of Theorem #1180
+
+GitHub · 2026-12-23T00:52:48Z  
+[Primer registro Lean · 2026-12-23T00:53:48Z](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/commit/030705bb8b52db9226a17db8b8298324047198ec)  
+Colombia · 2026-12-22T19:53:48-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/blob/030705bb8b52db9226a17db8b8298324047198ec/Teorema1180No2MulSq61.lean#L9)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548213)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701600)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701601)
+
+## Theorem 1181
+
+[MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-) · Statement of Theorem #1181
+
+GitHub · 2026-12-23T00:59:06Z  
+[Primer registro Lean · 2026-12-23T00:59:51Z](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/commit/d518a1984c1bead4a2aef0277450f0fcccd85873)  
+Colombia · 2026-12-22T19:59:51-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/blob/d518a1984c1bead4a2aef0277450f0fcccd85873/Teorema1181No2MulNsq73.lean#L9)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548261)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701591)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701592)
+
+## Theorem 1200
+
+[MILO-Theorem-1200-CRT14739-Filter-P73](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73) · Certified structural extension (Engines 1–5 and Master Theorem)
+
+GitHub · 2026-12-23T23:34:32Z  
+[Primer registro Lean · 2026-12-23T23:35:31Z](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73/commit/51b4508417b9d20559880e76bc79783e9fb3f24d)  
+Colombia · 2026-12-23T18:35:31-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73/blob/51b4508417b9d20559880e76bc79783e9fb3f24d/Teorema1200CRT14739P73.lean#L41)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584227)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584228)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697366)  
+[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697367)
 
 ## Theorem 1201
 
@@ -38,6 +86,15 @@ Colombia · 2026-12-09T17:30:13-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1267-Linear-Mod1-Bound-C1/blob/00cd28be66324afd5fea9e90b48bba8c38337849/Teorema1267CotaLinealMod1C1.lean#L21)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25025965)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25025966)
+
+## Theorem 1352
+
+[MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes) · Teorema #1352 de MILO (`c1_pos2_fuerza_q_y_r_mod8_1`)
+
+GitHub · 2026-12-28T02:44:06Z  
+[Primer registro Lean · 2026-12-28T02:44:56Z](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes/commit/146d22d6451f0e94fa6965f17decf5cdb9755dae)  
+Colombia · 2026-12-27T21:44:56-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes/blob/146d22d6451f0e94fa6965f17decf5cdb9755dae/Teorema1352Pos2FuerzaQRMod81.lean#L15)
 
 ## Theorem 1357
 
@@ -427,6 +484,15 @@ Colombia · 2026-12-26T22:30:46-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674793)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697555)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697556)
+
+## Theorem 1742
+
+[MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case) · Teorema #1742 de MILO (`MILO.Cubica8195.cuadrado`)
+
+GitHub · 2026-12-28T02:55:24Z  
+[Primer registro Lean · 2026-12-28T02:56:49Z](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case/commit/6b7d3a49bbed9839a8ce805d3958f9b7f502f998)  
+Colombia · 2026-12-27T21:56:49-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case/blob/6b7d3a49bbed9839a8ce805d3958f9b7f502f998/Teorema1742CuadradoCubica.lean#L16)
 
 ## Theorem 1747
 

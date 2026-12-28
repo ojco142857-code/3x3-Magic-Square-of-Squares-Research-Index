@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**138 distinct numbered theorems / teoremas numerados distintos** · **115 public repositories** · 115 scanned for source files · 0 pending · 115 linked to Zenodo
+**144 distinct numbered theorems / teoremas numerados distintos** · **121 public repositories** · 121 scanned for source files · 0 pending · 115 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**138 de 138 teoremas con fecha Lean** · 115 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**144 de 144 teoremas con fecha Lean** · 115 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–1200](blocks/theorems-00001.md) · [1201–1755](blocks/theorems-00002.md)
+[1–1175](blocks/theorems-00001.md) · [1176–1755](blocks/theorems-00002.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
+- 2026-12-28 · [MILO-Theorem-377-Gaussian-Period-Certification](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification)
+- 2026-12-28 · [MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case)
+- 2026-12-28 · [MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure)
+- 2026-12-28 · [MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes)
+- 2026-12-28 · [MILO-Theorem-962-Fifth-Block-Certification-F289](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289)
+- 2026-12-28 · [MILO-Theorem-572-Closure-by-Coprimality-Position-II](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II)
 - 2026-12-28 · [MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference](https://github.com/ojco142857-code/MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference)
 - 2026-12-27 · [MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support](https://github.com/ojco142857-code/MILO-Theorem-1547-Quadratic-Representation-of-Weighted-2N-in-Negative-Composite-Support)
 - 2026-12-27 · [MILO-Theorem-238-Exact-Coeffs-Family-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-238-Exact-Coeffs-Family-5a-17-661)
 - 2026-12-27 · [MILO-Theorem-1603-Gaussian-Projection-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1603-Gaussian-Projection-Exclusion)
-- 2026-12-27 · [MILO-Theorem-1213-Prime-Ladder-113-197](https://github.com/ojco142857-code/MILO-Theorem-1213-Prime-Ladder-113-197)
-- 2026-12-27 · [MILO-Theorem-823-Quartic-Barrier-mG145](https://github.com/ojco142857-code/MILO-Theorem-823-Quartic-Barrier-mG145)
-- 2026-12-27 · [MILO-Theorem-433-Family-3761-Mod-191-Closure](https://github.com/ojco142857-code/MILO-Theorem-433-Family-3761-Mod-191-Closure)
-- 2026-12-27 · [MILO-Theorem-1018-Pythagorean-Classification-mG17](https://github.com/ojco142857-code/MILO-Theorem-1018-Pythagorean-Classification-mG17)
-- 2026-12-27 · [MILO-Theorem-43-Mixed-Axes-Valuation-Sum](https://github.com/ojco142857-code/MILO-Theorem-43-Mixed-Axes-Valuation-Sum)
-- 2026-12-27 · [MILO-Theorem-1408-SC10-Mod-37-Obstruction](https://github.com/ojco142857-code/MILO-Theorem-1408-SC10-Mod-37-Obstruction)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–115](blocks/00002.md)
+[1–100](blocks/00001.md) · [101–121](blocks/00002.md)
 
 ## Machine access
 

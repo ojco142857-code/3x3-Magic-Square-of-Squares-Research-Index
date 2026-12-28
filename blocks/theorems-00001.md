@@ -1,4 +1,4 @@
-# MILO · 1–1200
+# MILO · 1–1175
 
 [Index](../README.md)
 
@@ -334,6 +334,15 @@ Colombia · 2026-12-15T01:12:00-05:00
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25225148)  
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25225149)
 
+## Theorem 377
+
+[MILO-Theorem-377-Gaussian-Period-Certification](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification) · Teorema #377 de MILO (`normalizaciones_y_periodos_mod41_67_137`)
+
+GitHub · 2026-12-28T02:58:42Z  
+[Primer registro Lean · 2026-12-28T03:00:02Z](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification/commit/fa488e339fe081344b70cde324f098caec230e49)  
+Colombia · 2026-12-27T22:00:02-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification/blob/fa488e339fe081344b70cde324f098caec230e49/Teorema377Normalizaciones.lean#L34)
+
 ## Theorem 382
 
 [MILO-Theorem-382-Modular-Bridge-17-Z67-Z137](https://github.com/ojco142857-code/MILO-Theorem-382-Modular-Bridge-17-Z67-Z137) · Teorema #382 de MILO — Tabla exacta del puente $P = 17$ en $\mathbb{Z}/67\mathbb{Z}$
@@ -515,6 +524,15 @@ Colombia · 2026-12-09T16:52:25-05:00
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25025335)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25025336)
 
+## Theorem 572
+
+[MILO-Theorem-572-Closure-by-Coprimality-Position-II](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II) · Teorema #572 de MILO — Cierre por Coprimalidad del Caso 2 de Posición II $(-1,-1,-1)$ en el Régimen Triplemente Central de $c = 1$ (`cierre_caso2_coprimalidad_posII_mmm_c1`)
+
+GitHub · 2026-12-28T02:15:52Z  
+[Primer registro Lean · 2026-12-28T02:20:05Z](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II/commit/387ec956be9fde3e7c76b70ad1ae03176a67735c)  
+Colombia · 2026-12-27T21:20:05-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II/blob/387ec956be9fde3e7c76b70ad1ae03176a67735c/Teorema572CierreCaso2PosII.lean#L16)
+
 ## Theorem 577
 
 [MILO-Theorem-577-Position-I-Double-Central-Closure-c-1-](https://github.com/ojco142857-code/MILO-Theorem-577-Position-I-Double-Central-Closure-c-1-) · Teorema #577 de MILO (`cierre_posI_doble_central_eps_pos_c1`) — Cierre incondicional de $\epsilon_p = +1$ en Posición I doblemente central ($c = 1$)
@@ -690,6 +708,15 @@ Colombia · 2026-12-09T19:59:21-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-710/blob/7986db365e6d29b521f7f6104123e56c112b609e/Teorema710CoprimalidadReforzadaC1.lean#L21)  
 [Zenodo · 2026-12-10](https://doi.org/10.5281/zenodo.25028597)  
 [Zenodo · 2026-12-10](https://doi.org/10.5281/zenodo.25028598)
+
+## Theorem 767
+
+[MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure) · Teorema #767 de MILO (`cota_KA_sq_en_N17_mG25`)
+
+GitHub · 2026-12-28T02:47:57Z  
+[Primer registro Lean · 2026-12-28T02:48:40Z](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure/commit/6eb2e07fc5e72afb3599c942298e202d18a62f34)  
+Colombia · 2026-12-27T21:48:40-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure/blob/6eb2e07fc5e72afb3599c942298e202d18a62f34/Teorema767CotaKAN17mG25.lean#L12)
 
 ## Theorem 772
 
@@ -867,6 +894,15 @@ Colombia · 2026-12-11T20:14:46-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-888-Row17-615-Pair-Exclusion-T1-K1/blob/1de85b8e8dcd98c23463fc10dc5529a9d9c38d48/Teorema888FranjaRow17AisladoT1K1.lean#L16)  
 [Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25109583)  
 [Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25109584)
+
+## Theorem 962
+
+[MILO-Theorem-962-Fifth-Block-Certification-F289](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289) · Teorema #962 de MILO (`rc5_854`)
+
+GitHub · 2026-12-28T02:42:25Z  
+[Primer registro Lean · 2026-12-28T02:43:11Z](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289/commit/acaa4f765a745a669e1c801061848f936eadb638)  
+Colombia · 2026-12-27T21:43:11-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289/blob/acaa4f765a745a669e1c801061848f936eadb638/Teorema962Rc5854.lean#L34)
 
 ## Theorem 967
 
@@ -1127,51 +1163,3 @@ Colombia · 2026-12-19T18:33:15-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1175-Exhaustive-Odd-Classification-61-Ladder-check_lt61-/blob/c2f2097bf9f98b3a21f3c798fb59c61d0b366fec/Teorema1175EscaleraHasta61.lean#L19)  
 [Zenodo · 2026-12-19](https://doi.org/10.5281/zenodo.25432792)  
 [Zenodo · 2026-12-19](https://doi.org/10.5281/zenodo.25432793)
-
-## Theorem 1176
-
-[MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder) · Teorema #1176 de MILO — Obstrucción Cuadrática Universal para Primos Divisores de `G` en `m_0 = 9` (`obstruccion_cuadratica_primo_divide_G_m0_nueve`)
-
-GitHub · 2026-12-20T01:08:11Z  
-[Primer registro Lean · 2026-12-20T01:09:16Z](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder/commit/31b0d76f6706abde94118a3ee909f57b4b8260f8)  
-Colombia · 2026-12-19T20:09:16-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1176-Quadratic-Obstruction-in-m0-9-Escape-Ladder/blob/31b0d76f6706abde94118a3ee909f57b4b8260f8/Teorema1176ObstruccionM0Nueve.lean#L10)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25434567)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25434568)
-
-## Theorem 1180
-
-[MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-) · Statement of Theorem #1180
-
-GitHub · 2026-12-23T00:52:48Z  
-[Primer registro Lean · 2026-12-23T00:53:48Z](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/commit/030705bb8b52db9226a17db8b8298324047198ec)  
-Colombia · 2026-12-22T19:53:48-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1180-Quadratic-Obstruction-Mod-61-no_2_mul_sq_61-/blob/030705bb8b52db9226a17db8b8298324047198ec/Teorema1180No2MulSq61.lean#L9)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548213)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701600)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701601)
-
-## Theorem 1181
-
-[MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-) · Statement of Theorem #1181
-
-GitHub · 2026-12-23T00:59:06Z  
-[Primer registro Lean · 2026-12-23T00:59:51Z](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/commit/d518a1984c1bead4a2aef0277450f0fcccd85873)  
-Colombia · 2026-12-22T19:59:51-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1181-Non-Residue-Invariance-Mod-73-no_2_mul_nsq_73-/blob/d518a1984c1bead4a2aef0277450f0fcccd85873/Teorema1181No2MulNsq73.lean#L9)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25548261)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701591)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25701592)
-
-## Theorem 1200
-
-[MILO-Theorem-1200-CRT14739-Filter-P73](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73) · Certified structural extension (Engines 1–5 and Master Theorem)
-
-GitHub · 2026-12-23T23:34:32Z  
-[Primer registro Lean · 2026-12-23T23:35:31Z](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73/commit/51b4508417b9d20559880e76bc79783e9fb3f24d)  
-Colombia · 2026-12-23T18:35:31-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1200-CRT14739-Filter-P73/blob/51b4508417b9d20559880e76bc79783e9fb3f24d/Teorema1200CRT14739P73.lean#L41)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584227)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25584228)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697366)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697367)
