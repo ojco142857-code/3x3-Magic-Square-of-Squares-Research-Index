@@ -153,7 +153,9 @@ GitHub · 2026-12-28T01:07:30Z
 Colombia · 2026-12-27T20:08:46-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-182-Exact-Factor-Extraction-from-Square-Difference/blob/58c1d8563f428d364d7ba3d7e27773d22b78abad/Teorema182FiltroDiferencia.lean#L13)  
 [Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25701890)  
-[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25701891)
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25701891)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25702072)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25702073)
 
 ## Theorem 187
 
@@ -341,7 +343,11 @@ Colombia · 2026-12-15T01:12:00-05:00
 GitHub · 2026-12-28T02:58:42Z  
 [Primer registro Lean · 2026-12-28T03:00:02Z](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification/commit/fa488e339fe081344b70cde324f098caec230e49)  
 Colombia · 2026-12-27T22:00:02-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification/blob/fa488e339fe081344b70cde324f098caec230e49/Teorema377Normalizaciones.lean#L34)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification/blob/fa488e339fe081344b70cde324f098caec230e49/Teorema377Normalizaciones.lean#L34)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703820)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703821)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706434)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706435)
 
 ## Theorem 382
 
@@ -531,7 +537,11 @@ Colombia · 2026-12-09T16:52:25-05:00
 GitHub · 2026-12-28T02:15:52Z  
 [Primer registro Lean · 2026-12-28T02:20:05Z](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II/commit/387ec956be9fde3e7c76b70ad1ae03176a67735c)  
 Colombia · 2026-12-27T21:20:05-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II/blob/387ec956be9fde3e7c76b70ad1ae03176a67735c/Teorema572CierreCaso2PosII.lean#L16)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-572-Closure-by-Coprimality-Position-II/blob/387ec956be9fde3e7c76b70ad1ae03176a67735c/Teorema572CierreCaso2PosII.lean#L16)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703112)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703113)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706239)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706240)
 
 ## Theorem 577
 
@@ -716,7 +726,11 @@ Colombia · 2026-12-09T19:59:21-05:00
 GitHub · 2026-12-28T02:47:57Z  
 [Primer registro Lean · 2026-12-28T02:48:40Z](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure/commit/6eb2e07fc5e72afb3599c942298e202d18a62f34)  
 Colombia · 2026-12-27T21:48:40-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure/blob/6eb2e07fc5e72afb3599c942298e202d18a62f34/Teorema767CotaKAN17mG25.lean#L12)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-767-Quadratic-Bound-Conic-F25-Closure/blob/6eb2e07fc5e72afb3599c942298e202d18a62f34/Teorema767CotaKAN17mG25.lean#L12)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703571)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703572)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706390)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706391)
 
 ## Theorem 772
 
@@ -902,7 +916,11 @@ Colombia · 2026-12-11T20:14:46-05:00
 GitHub · 2026-12-28T02:42:25Z  
 [Primer registro Lean · 2026-12-28T02:43:11Z](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289/commit/acaa4f765a745a669e1c801061848f936eadb638)  
 Colombia · 2026-12-27T21:43:11-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289/blob/acaa4f765a745a669e1c801061848f936eadb638/Teorema962Rc5854.lean#L34)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-962-Fifth-Block-Certification-F289/blob/acaa4f765a745a669e1c801061848f936eadb638/Teorema962Rc5854.lean#L34)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703435)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703436)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706383)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706386)
 
 ## Theorem 967
 

@@ -94,7 +94,11 @@ Colombia · 2026-12-09T17:30:13-05:00
 GitHub · 2026-12-28T02:44:06Z  
 [Primer registro Lean · 2026-12-28T02:44:56Z](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes/commit/146d22d6451f0e94fa6965f17decf5cdb9755dae)  
 Colombia · 2026-12-27T21:44:56-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes/blob/146d22d6451f0e94fa6965f17decf5cdb9755dae/Teorema1352Pos2FuerzaQRMod81.lean#L15)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1352-Quadratic-Obstruction-Derived-Axes/blob/146d22d6451f0e94fa6965f17decf5cdb9755dae/Teorema1352Pos2FuerzaQRMod81.lean#L15)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703495)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703496)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706251)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706252)
 
 ## Theorem 1357
 
@@ -492,7 +496,11 @@ Colombia · 2026-12-26T22:30:46-05:00
 GitHub · 2026-12-28T02:55:24Z  
 [Primer registro Lean · 2026-12-28T02:56:49Z](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case/commit/6b7d3a49bbed9839a8ce805d3958f9b7f502f998)  
 Colombia · 2026-12-27T21:56:49-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case/blob/6b7d3a49bbed9839a8ce805d3958f9b7f502f998/Teorema1742CuadradoCubica.lean#L16)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case/blob/6b7d3a49bbed9839a8ce805d3958f9b7f502f998/Teorema1742CuadradoCubica.lean#L16)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703637)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25703638)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706412)  
+[Zenodo · 2026-12-28](https://doi.org/10.5281/zenodo.25706413)
 
 ## Theorem 1747
 
