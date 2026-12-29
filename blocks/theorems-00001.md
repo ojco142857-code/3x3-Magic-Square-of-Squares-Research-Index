@@ -1,4 +1,4 @@
-# MILO · 1–1175
+# MILO · 1–1162
 
 [Index](../README.md)
 
@@ -132,6 +132,17 @@ Colombia · 2026-12-26T22:00:12-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674051)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696758)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25696759)
+
+## Theorem 50
+
+[MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3](https://github.com/ojco142857-code/MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3) · Teorema #50 de MILO (`CuadradosMagicos3x3.Nivel3.positivo_le_abs_de_dvd`)
+
+GitHub · 2026-12-29T01:00:26Z  
+[Primer registro Lean · 2026-12-29T01:01:06Z](https://github.com/ojco142857-code/MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3/commit/90af8ea6dc2db870903005fb5de37f94169f8279)  
+Colombia · 2026-12-28T20:01:06-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3/blob/90af8ea6dc2db870903005fb5de37f94169f8279/Teorema50PositivoLeAbsDvd.lean#L22)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735259)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735260)
 
 ## Theorem 100
 
@@ -313,6 +324,15 @@ Colombia · 2026-12-26T22:39:09-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674997)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25693263)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25693264)
+
+## Theorem 245
+
+[MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661) · Teorema #245 de MILO (`branch_17_false`)
+
+GitHub · 2026-12-29T01:21:02Z  
+[Primer registro Lean · 2026-12-29T01:22:35Z](https://github.com/ojco142857-code/MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661/commit/67ffa2c974386027c897ac6dae36d7a622251c14)  
+Colombia · 2026-12-28T20:22:35-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661/blob/67ffa2c974386027c897ac6dae36d7a622251c14/Teorema245Branch17False.lean#L93)
 
 ## Theorem 250
 
@@ -697,6 +717,15 @@ Colombia · 2026-12-09T16:07:09-05:00
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25024559)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25024560)
 
+## Theorem 635
+
+[MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P) · Teorema #635 de MILO (`acotamiento_50625_y_625_c2`)
+
+GitHub · 2026-12-29T01:16:34Z  
+[Primer registro Lean · 2026-12-29T01:17:32Z](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/commit/b74b839db74bef42633cd6cf478316317caa8b0e)  
+Colombia · 2026-12-28T20:17:32-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/blob/b74b839db74bef42633cd6cf478316317caa8b0e/Teorema635Acotamiento50625.lean#L22)
+
 ## Theorem 690
 
 [MILO-Theorem-690-Universal-Partial-Gaussian-Descent](https://github.com/ojco142857-code/MILO-Theorem-690-Universal-Partial-Gaussian-Descent) · Theorem #690 (MILO) — Universal Partial Gaussian Descent on the Positive Branch of $c = 2$ for $G_{\mathrm{eff}} = D \cdot G&#x27;$ ($N_3$)
@@ -886,6 +915,15 @@ Colombia · 2026-12-26T22:21:41-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674396)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697198)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697199)
+
+## Theorem 830
+
+[MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156) · Teorema #830 de MILO (`cierre_universal_mG_ge_9_Nstar_le_156`)
+
+GitHub · 2026-12-29T01:10:28Z  
+[Primer registro Lean · 2026-12-29T01:11:42Z](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156/commit/4fe94525684614583f1ab29aabbfe481ed9898a5)  
+Colombia · 2026-12-28T20:11:42-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156/blob/4fe94525684614583f1ab29aabbfe481ed9898a5/Teorema830CierreMGGe9.lean#L26)
 
 ## Theorem 871
 
@@ -1079,6 +1117,17 @@ Colombia · 2026-12-26T22:11:24-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697333)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697334)
 
+## Theorem 1025
+
+[MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128](https://github.com/ojco142857-code/MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128) · Teorema #1025 de MILO (`cert_F2_6034961`)
+
+GitHub · 2026-12-29T01:03:20Z  
+[Primer registro Lean · 2026-12-29T01:04:39Z](https://github.com/ojco142857-code/MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128/commit/85974b707b5e2d55c514fe3667a9c712c1bd59e7)  
+Colombia · 2026-12-28T20:04:39-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128/blob/85974b707b5e2d55c514fe3667a9c712c1bd59e7/Teorema1025CertF26034961.lean#L87)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735614)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735615)
+
 ## Theorem 1046
 
 [MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion) · MILO Theorem #1046 — Sharp Lower Bound and Exclusion of $p = 17$ for Escape Primes
@@ -1089,6 +1138,15 @@ Colombia · 2026-12-14T20:23:50-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion/blob/1189922b2350a8c5272498b8a36fe7150d05e6e1/Teorema1046PrimoEscapeGe5.lean#L24)  
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218209)  
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218210)
+
+## Theorem 1120
+
+[MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4) · Teorema #1120 de MILO (`MILO.M09Bloque88.bloque4`)
+
+GitHub · 2026-12-29T01:14:12Z  
+[Primer registro Lean · 2026-12-29T01:15:00Z](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/commit/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb)  
+Colombia · 2026-12-28T20:15:00-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/blob/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb/Teorema1120Bloque4.lean#L38)
 
 ## Theorem 1157
 
@@ -1113,71 +1171,3 @@ Colombia · 2026-12-20T16:12:22-05:00
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463852)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697347)  
 [Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697348)
-
-## Theorem 1170
-
-[MILO-Theorem-1170-Algebraic-Closure-of-m0-9-Up-to-150M-and-5B](https://github.com/ojco142857-code/MILO-Theorem-1170-Algebraic-Closure-of-m0-9-Up-to-150M-and-5B) · Teorema #1170 de MILO — Cierre algebraico de `m₀ = 9` hasta `N_* ≤ 150.863.418` y `5.075.045.407` (`cierre_algebraico_m0_nueve_150M_y_5B`)
-
-GitHub · 2026-12-20T19:26:55Z  
-[Primer registro Lean · 2026-12-20T19:27:38Z](https://github.com/ojco142857-code/MILO-Theorem-1170-Algebraic-Closure-of-m0-9-Up-to-150M-and-5B/commit/ca5abab3b38758b6ce8df889007ed0d0fe7c8aa1)  
-Colombia · 2026-12-20T14:27:38-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1170-Algebraic-Closure-of-m0-9-Up-to-150M-and-5B/blob/ca5abab3b38758b6ce8df889007ed0d0fe7c8aa1/Teorema1170CierreM0Nueve150M5B.lean#L13)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461141)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25461142)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697356)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697357)
-
-## Theorem 1171
-
-[Block 01](https://github.com/ojco142857-code/MILO-Block-01-Nine-Theorems-Lean-4-Mathlib) · [Lean `no_2_mul_sq_5`](https://github.com/ojco142857-code/MILO-Block-01-Nine-Theorems-Lean-4-Mathlib/blob/main/Bloque01MILO.lean#L323)
-
-GitHub · 2026-12-12T15:52:35Z  
-[Primer registro Lean · 2026-12-12T15:54:04Z](https://github.com/ojco142857-code/MILO-Block-01-Nine-Theorems-Lean-4-Mathlib/commit/135b6fb70d7eebb698c235f428315e03ffce2126)  
-Colombia · 2026-12-12T10:54:04-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Block-01-Nine-Theorems-Lean-4-Mathlib/blob/135b6fb70d7eebb698c235f428315e03ffce2126/Bloque01MILO.lean#L323)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25129445)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25129446)
-
-## Theorem 1172
-
-[Block 02](https://github.com/ojco142857-code/MILO-Block-02-Nine-Theorems-Lean-4-Mathlib) · [Lean `no_2_mul_sq_29`](https://github.com/ojco142857-code/MILO-Block-02-Nine-Theorems-Lean-4-Mathlib/blob/main/Bloque02MILO.lean#L380)
-
-GitHub · 2026-12-12T17:35:08Z  
-[Primer registro Lean · 2026-12-12T17:38:56Z](https://github.com/ojco142857-code/MILO-Block-02-Nine-Theorems-Lean-4-Mathlib/commit/cba55403cc9427ecedfa81e4e7dc171eba0b90e6)  
-Colombia · 2026-12-12T12:38:56-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Block-02-Nine-Theorems-Lean-4-Mathlib/blob/cba55403cc9427ecedfa81e4e7dc171eba0b90e6/Bloque02MILO.lean#L380)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25132647)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25132648)
-
-## Theorem 1173
-
-[Block 03](https://github.com/ojco142857-code/MILO-Block-03-Nine-Theorems-Lean-4-Mathlib) · [Lean `no_2_mul_sq_37`](https://github.com/ojco142857-code/MILO-Block-03-Nine-Theorems-Lean-4-Mathlib/blob/main/Bloque03MILO.lean#L238)
-
-GitHub · 2026-12-12T23:23:43Z  
-[Primer registro Lean · 2026-12-12T23:26:02Z](https://github.com/ojco142857-code/MILO-Block-03-Nine-Theorems-Lean-4-Mathlib/commit/359e9801f694e800b38715cec58a835cb493489b)  
-Colombia · 2026-12-12T18:26:02-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Block-03-Nine-Theorems-Lean-4-Mathlib/blob/359e9801f694e800b38715cec58a835cb493489b/Bloque03MILO.lean#L238)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25138633)  
-[Zenodo · 2026-12-12](https://doi.org/10.5281/zenodo.25138634)
-
-## Theorem 1174
-
-[MILO-Teorema-1174-Preservaci-n-de-no-residuos-cuadr-ticos-bajo-multiplicaci-n-por-2-m-dulo-41](https://github.com/ojco142857-code/MILO-Teorema-1174-Preservaci-n-de-no-residuos-cuadr-ticos-bajo-multiplicaci-n-por-2-m-dulo-41) · Logro #36 — Teorema #1174 de MILO (`no_2_mul_nsq_41`)
-
-GitHub · 2026-12-17T00:31:16Z  
-[Primer registro Lean · 2026-12-17T00:32:25Z](https://github.com/ojco142857-code/MILO-Teorema-1174-Preservaci-n-de-no-residuos-cuadr-ticos-bajo-multiplicaci-n-por-2-m-dulo-41/commit/1ca9dd7fda7d46aca644f54a618ab1f31475b25f)  
-Colombia · 2026-12-16T19:32:25-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Teorema-1174-Preservaci-n-de-no-residuos-cuadr-ticos-bajo-multiplicaci-n-por-2-m-dulo-41/blob/1ca9dd7fda7d46aca644f54a618ab1f31475b25f/Teorema1174No2MulNsq41.lean#L23)  
-[Zenodo · 2026-12-17](https://doi.org/10.5281/zenodo.25310837)  
-[Zenodo · 2026-12-17](https://doi.org/10.5281/zenodo.25310838)
-
-## Theorem 1175
-
-[MILO-Theorem-1175-Exhaustive-Odd-Classification-61-Ladder-check_lt61-](https://github.com/ojco142857-code/MILO-Theorem-1175-Exhaustive-Odd-Classification-61-Ladder-check_lt61-) · Statement of MILO Theorem #1175 (`check_lt61`)
-
-GitHub · 2026-12-19T23:32:36Z  
-[Primer registro Lean · 2026-12-19T23:33:15Z](https://github.com/ojco142857-code/MILO-Theorem-1175-Exhaustive-Odd-Classification-61-Ladder-check_lt61-/commit/c2f2097bf9f98b3a21f3c798fb59c61d0b366fec)  
-Colombia · 2026-12-19T18:33:15-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1175-Exhaustive-Odd-Classification-61-Ladder-check_lt61-/blob/c2f2097bf9f98b3a21f3c798fb59c61d0b366fec/Teorema1175EscaleraHasta61.lean#L19)  
-[Zenodo · 2026-12-19](https://doi.org/10.5281/zenodo.25432792)  
-[Zenodo · 2026-12-19](https://doi.org/10.5281/zenodo.25432793)
