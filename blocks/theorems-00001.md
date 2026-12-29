@@ -1,4 +1,4 @@
-# MILO · 1–1162
+# MILO · 1–1025
 
 [Index](../README.md)
 
@@ -143,6 +143,19 @@ Colombia · 2026-12-28T20:01:06-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3/blob/90af8ea6dc2db870903005fb5de37f94169f8279/Teorema50PositivoLeAbsDvd.lean#L22)  
 [Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735259)  
 [Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735260)
+
+## Theorem 55
+
+[MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge](https://github.com/ojco142857-code/MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge) · Teorema #55 de MILO (`identidad_lineal_tres_coprimas_c3_sim`)
+
+GitHub · 2026-12-29T04:42:54Z  
+[Primer registro Lean · 2026-12-29T04:42:53Z](https://github.com/ojco142857-code/MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge/commit/21168434d026c082f203bcdc4d1363694723f3d3)  
+Colombia · 2026-12-28T23:42:53-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge/blob/21168434d026c082f203bcdc4d1363694723f3d3/Teorema55IdentidadLinealC3Sim.lean#L18)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741137)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741138)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741651)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741652)
 
 ## Theorem 100
 
@@ -528,6 +541,17 @@ Colombia · 2026-12-14T21:54:36-05:00
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25219852)  
 [Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25219853)
 
+## Theorem 445
+
+[MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7](https://github.com/ojco142857-code/MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7) · Teorema #445 de MILO (`cierre_c1_familia_10133_mod7`)
+
+GitHub · 2026-12-29T04:43:12Z  
+[Primer registro Lean · 2026-12-29T04:43:11Z](https://github.com/ojco142857-code/MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7/commit/b1b33a69583a07646602652331b904283e55df63)  
+Colombia · 2026-12-28T23:43:11-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7/blob/b1b33a69583a07646602652331b904283e55df63/Teorema445Cierre10133Mod7.lean#L72)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741158)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25757377)
+
 ## Theorem 530
 
 [MILO-Theorem-530-Universal-Closure-Coprime-Triples](https://github.com/ojco142857-code/MILO-Theorem-530-Universal-Closure-Coprime-Triples) · Theorem #530 (MILO) — Universal Closure of Coprime Triples ($c \ge 3$) for Three Infinite Families of Three-Prime Centers ($N_3$)
@@ -725,6 +749,18 @@ GitHub · 2026-12-29T01:16:34Z
 [Primer registro Lean · 2026-12-29T01:17:32Z](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/commit/b74b839db74bef42633cd6cf478316317caa8b0e)  
 Colombia · 2026-12-28T20:17:32-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/blob/b74b839db74bef42633cd6cf478316317caa8b0e/Teorema635Acotamiento50625.lean#L22)
+
+## Theorem 640
+
+[MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants) · Statement of Theorem #640
+
+GitHub · 2026-12-29T04:43:41Z  
+[Primer registro Lean · 2026-12-29T04:43:40Z](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/commit/0203b13d13651d858b89d3611e6612b54b95a304)  
+Colombia · 2026-12-28T23:43:40-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/blob/0203b13d13651d858b89d3611e6612b54b95a304/Teorema640CotaF2MenorWPosI.lean#L18)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741198)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741199)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741667)
 
 ## Theorem 690
 
@@ -924,6 +960,18 @@ GitHub · 2026-12-29T01:10:28Z
 [Primer registro Lean · 2026-12-29T01:11:42Z](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156/commit/4fe94525684614583f1ab29aabbfe481ed9898a5)  
 Colombia · 2026-12-28T20:11:42-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156/blob/4fe94525684614583f1ab29aabbfe481ed9898a5/Teorema830CierreMGGe9.lean#L26)
+
+## Theorem 835
+
+[MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p](https://github.com/ojco142857-code/MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p) · Statement of Theorem #835
+
+GitHub · 2026-12-29T04:43:21Z  
+[Primer registro Lean · 2026-12-29T04:43:20Z](https://github.com/ojco142857-code/MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p/commit/569b01e452e3eacd46a43ea85f41178defd7ae3e)  
+Colombia · 2026-12-28T23:43:20-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p/blob/569b01e452e3eacd46a43ea85f41178defd7ae3e/Teorema835CierreMod5FDvd5.lean#L19)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741295)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741296)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741733)
 
 ## Theorem 871
 
@@ -1127,47 +1175,3 @@ Colombia · 2026-12-28T20:04:39-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128/blob/85974b707b5e2d55c514fe3667a9c712c1bd59e7/Teorema1025CertF26034961.lean#L87)  
 [Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735614)  
 [Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735615)
-
-## Theorem 1046
-
-[MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion) · MILO Theorem #1046 — Sharp Lower Bound and Exclusion of $p = 17$ for Escape Primes
-
-GitHub · 2026-12-15T01:21:58Z  
-[Primer registro Lean · 2026-12-15T01:23:50Z](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion/commit/1189922b2350a8c5272498b8a36fe7150d05e6e1)  
-Colombia · 2026-12-14T20:23:50-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion/blob/1189922b2350a8c5272498b8a36fe7150d05e6e1/Teorema1046PrimoEscapeGe5.lean#L24)  
-[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218209)  
-[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218210)
-
-## Theorem 1120
-
-[MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4) · Teorema #1120 de MILO (`MILO.M09Bloque88.bloque4`)
-
-GitHub · 2026-12-29T01:14:12Z  
-[Primer registro Lean · 2026-12-29T01:15:00Z](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/commit/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb)  
-Colombia · 2026-12-28T20:15:00-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/blob/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb/Teorema1120Bloque4.lean#L38)
-
-## Theorem 1157
-
-[MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223) · Teorema #1157 de MILO (`tramo2_6`)
-
-GitHub · 2026-12-15T03:08:16Z  
-[Primer registro Lean · 2026-12-15T03:10:07Z](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223/commit/8ef82f77548f64ef2c2e1bbe84f7ad27e889c20d)  
-Colombia · 2026-12-14T22:10:07-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223/blob/8ef82f77548f64ef2c2e1bbe84f7ad27e889c20d/Teorema1157Tramo26DosFactores.lean#L35)  
-[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25220143)  
-[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25220144)
-
-## Theorem 1162
-
-[MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-) · Teorema #1162 de MILO (`tramo2_11`) — Cierre del tramo $q = 2$, $352 \le z \le 383$ en la clasificación de dos factores hasta $N_* \le 54\,309\,963$
-
-GitHub · 2026-12-20T21:11:37Z  
-[Primer registro Lean · 2026-12-20T21:12:22Z](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-/commit/632a94d30da1e55bb3e926aef4d9f70000760697)  
-Colombia · 2026-12-20T16:12:22-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-/blob/632a94d30da1e55bb3e926aef4d9f70000760697/Teorema1162Tramo211.lean#L32)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463851)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463852)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697347)  
-[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697348)

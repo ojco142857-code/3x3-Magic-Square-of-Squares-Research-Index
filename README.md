@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**152 distinct numbered theorems / teoremas numerados distintos** · **129 public repositories** · 129 scanned for source files · 0 pending · 124 linked to Zenodo
+**161 distinct numbered theorems / teoremas numerados distintos** · **138 public repositories** · 138 scanned for source files · 0 pending · 133 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**152 de 152 teoremas con fecha Lean** · 124 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**161 de 161 teoremas con fecha Lean** · 133 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–1162](blocks/theorems-00001.md) · [1170–1755](blocks/theorems-00002.md)
+[1–1025](blocks/theorems-00001.md) · [1030–1755](blocks/theorems-00002.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
+- 2026-12-29 · [MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation](https://github.com/ojco142857-code/MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation)
+- 2026-12-29 · [MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation](https://github.com/ojco142857-code/MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation)
+- 2026-12-29 · [MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants)
+- 2026-12-29 · [MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration](https://github.com/ojco142857-code/MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration)
+- 2026-12-29 · [MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p](https://github.com/ojco142857-code/MILO-Theorem-835-Diophantine-Closure-Mod5-F-Divides-5-F5-Anisotropy-Legendre-2-p)
+- 2026-12-29 · [MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7](https://github.com/ojco142857-code/MILO-Theorem-445-Branch-C1-Closure-Family-5a-17-10133-Gaussian-Obstruction-Mod7)
+- 2026-12-29 · [MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5](https://github.com/ojco142857-code/MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5)
+- 2026-12-29 · [MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge](https://github.com/ojco142857-code/MILO-Theorem-55-Antisymmetric-Linear-Identity-Branch-C3-Coprimality-1-2-Sign-Table-Bridge)
+- 2026-12-29 · [MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion)
 - 2026-12-29 · [MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-245-BR-Branch17-Gaussian-Norms-Mod625-Universal-Exclusion-Family-5a-17-661)
-- 2026-12-29 · [MILO-Theorem-1610-Conjugate-Odd-Powers-Gaussian-Diagonal-Bridge-Mod4-Periodicity](https://github.com/ojco142857-code/MILO-Theorem-1610-Conjugate-Odd-Powers-Gaussian-Diagonal-Bridge-Mod4-Periodicity)
-- 2026-12-29 · [MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P)
-- 2026-12-29 · [MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4)
-- 2026-12-29 · [MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156](https://github.com/ojco142857-code/MILO-Theorem-830-Universal-Pythagorean-Lemma-Prime-Power-Bound-Subcase-C-Optimal-Threshold-156)
-- 2026-12-29 · [MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128](https://github.com/ojco142857-code/MILO-Theorem-1025-Formula-2-Closure-N6034961-Diophantine-Bridge-Universal-2-Adic-Obstruction-Mod128)
-- 2026-12-29 · [MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3](https://github.com/ojco142857-code/MILO-Theorem-50-Positive-Divisibility-Magnitude-Bound-and-Structural-Engines-in-the-c4-Branch-of-N3)
-- 2026-12-29 · [MILO-Theorem-1415-Multiplicative-Normalization-Mod81-Exact-Exponent-Filter-SC10](https://github.com/ojco142857-code/MILO-Theorem-1415-Multiplicative-Normalization-Mod81-Exact-Exponent-Filter-SC10)
-- 2026-12-28 · [MILO-Theorem-377-Gaussian-Period-Certification](https://github.com/ojco142857-code/MILO-Theorem-377-Gaussian-Period-Certification)
-- 2026-12-28 · [MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case](https://github.com/ojco142857-code/MILO-Theorem-1742-Cubic-Criterion-Quadratic-Case)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–129](blocks/00002.md)
+[1–100](blocks/00001.md) · [101–138](blocks/00002.md)
 
 ## Machine access
 

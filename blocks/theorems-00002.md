@@ -1,6 +1,63 @@
-# MILO · 1170–1755
+# MILO · 1030–1755
 
 [Index](../README.md)
+
+## Theorem 1030
+
+[MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5](https://github.com/ojco142857-code/MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5) · Teorema #1030 de MILO (`acoplamiento_cuartico_mod17_rama_par`)
+
+GitHub · 2026-12-29T04:43:03Z  
+[Primer registro Lean · 2026-12-29T04:43:02Z](https://github.com/ojco142857-code/MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5/commit/3db9d9702c3a517d4394f3cdb742b50eaf072310)  
+Colombia · 2026-12-28T23:43:02-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1030-Even-Branch-Quartic-Coupling-Mod17-Linear-Splitting-Obstruction-Mod5/blob/3db9d9702c3a517d4394f3cdb742b50eaf072310/Teorema1030CuarticaMod17.lean#L20)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741306)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741307)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741781)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741782)
+
+## Theorem 1046
+
+[MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion) · MILO Theorem #1046 — Sharp Lower Bound and Exclusion of $p = 17$ for Escape Primes
+
+GitHub · 2026-12-15T01:21:58Z  
+[Primer registro Lean · 2026-12-15T01:23:50Z](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion/commit/1189922b2350a8c5272498b8a36fe7150d05e6e1)  
+Colombia · 2026-12-14T20:23:50-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1046-Prime-Escape-Lower-Bound-17-Exclusion/blob/1189922b2350a8c5272498b8a36fe7150d05e6e1/Teorema1046PrimoEscapeGe5.lean#L24)  
+[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218209)  
+[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25218210)
+
+## Theorem 1120
+
+[MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4) · Teorema #1120 de MILO (`MILO.M09Bloque88.bloque4`)
+
+GitHub · 2026-12-29T01:14:12Z  
+[Primer registro Lean · 2026-12-29T01:15:00Z](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/commit/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb)  
+Colombia · 2026-12-28T20:15:00-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1120-Mod289-Classification-Pythagorean-Coverage-Diophantine-Exclusion-Block4/blob/5d1b8a27f02e86c84d71fafb51330ae0fe311ffb/Teorema1120Bloque4.lean#L38)
+
+## Theorem 1157
+
+[MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223) · Teorema #1157 de MILO (`tramo2_6`)
+
+GitHub · 2026-12-15T03:08:16Z  
+[Primer registro Lean · 2026-12-15T03:10:07Z](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223/commit/8ef82f77548f64ef2c2e1bbe84f7ad27e889c20d)  
+Colombia · 2026-12-14T22:10:07-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1157-Two-Factor-Descent-q2-Strip-192-223/blob/8ef82f77548f64ef2c2e1bbe84f7ad27e889c20d/Teorema1157Tramo26DosFactores.lean#L35)  
+[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25220143)  
+[Zenodo · 2026-12-15](https://doi.org/10.5281/zenodo.25220144)
+
+## Theorem 1162
+
+[MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-) · Teorema #1162 de MILO (`tramo2_11`) — Cierre del tramo $q = 2$, $352 \le z \le 383$ en la clasificación de dos factores hasta $N_* \le 54\,309\,963$
+
+GitHub · 2026-12-20T21:11:37Z  
+[Primer registro Lean · 2026-12-20T21:12:22Z](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-/commit/632a94d30da1e55bb3e926aef4d9f70000760697)  
+Colombia · 2026-12-20T16:12:22-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1162-Segment-q-2-352-z-383-Closure-tramo2_11-/blob/632a94d30da1e55bb3e926aef4d9f70000760697/Teorema1162Tramo211.lean#L32)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463851)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25463852)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697347)  
+[Zenodo · 2026-12-20](https://doi.org/10.5281/zenodo.25697348)
 
 ## Theorem 1170
 
@@ -143,6 +200,30 @@ Colombia · 2026-12-26T22:24:55-05:00
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25674512)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697385)  
 [Zenodo · 2026-12-27](https://doi.org/10.5281/zenodo.25697386)
+
+## Theorem 1220
+
+[MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation](https://github.com/ojco142857-code/MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation) · Statement of Theorem #1220
+
+GitHub · 2026-12-29T04:43:52Z  
+[Primer registro Lean · 2026-12-29T04:43:51Z](https://github.com/ojco142857-code/MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation/commit/1c851595f5b0315e2eecdef6f0b88ccdd9d850c1)  
+Colombia · 2026-12-28T23:43:51-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1220-Gaussian-Associativity-Mod-M-Multiplicative-Norm-Binary-Exponentiation/blob/1c851595f5b0315e2eecdef6f0b88ccdd9d850c1/Teorema1220AsociatividadGaussianaModM.lean#L21)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741339)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741340)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741892)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741893)
+
+## Theorem 1225
+
+[MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration](https://github.com/ojco142857-code/MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration) · Statement of Theorem #1225
+
+GitHub · 2026-12-29T04:43:32Z  
+[Primer registro Lean · 2026-12-29T04:43:30Z](https://github.com/ojco142857-code/MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration/commit/abd4ee2b50c7d23ed045d26def55a1bfe7635b19)  
+Colombia · 2026-12-28T23:43:30-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1225-Universal-Closure-Escape-Prime-521-Mod289-17adic-Degeneration/blob/abd4ee2b50c7d23ed045d26def55a1bfe7635b19/Teorema1225Cierre521Mod289.lean#L26)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741363)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741923)
 
 ## Theorem 1267
 
@@ -334,7 +415,20 @@ GitHub · 2026-12-29T00:57:26Z
 Colombia · 2026-12-28T19:58:20-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1415-Multiplicative-Normalization-Mod81-Exact-Exponent-Filter-SC10/blob/d5169c9c9dca0b391c6984f2ed85a6947fde4ca6/Teorema1415NormalizaSC10Mod81.lean#L17)  
 [Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735205)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735206)
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25735206)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25738113)
+
+## Theorem 1420
+
+[MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion) · Teorema #1420 de MILO (`MILO.SC10Orden3.periodo`)
+
+GitHub · 2026-12-29T04:42:44Z  
+[Primer registro Lean · 2026-12-29T04:42:42Z](https://github.com/ojco142857-code/MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion/commit/83bb7d3c05ec0b91ce730506452fd2ea49e23818)  
+Colombia · 2026-12-28T23:42:42-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1420-Monoid-Periodic-Reduction-Exact-Orders-Mod109-SC10-48-Triples-Exclusion/blob/83bb7d3c05ec0b91ce730506452fd2ea49e23818/Teorema1420Periodo.lean#L21)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741378)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741379)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741959)
 
 ## Theorem 1498
 
@@ -576,6 +670,19 @@ GitHub · 2026-12-29T01:18:43Z
 [Primer registro Lean · 2026-12-29T01:19:53Z](https://github.com/ojco142857-code/MILO-Theorem-1610-Conjugate-Odd-Powers-Gaussian-Diagonal-Bridge-Mod4-Periodicity/commit/7b36e4383aa8ef3d1f6dac643828bc3b13015fca)  
 Colombia · 2026-12-28T20:19:53-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1610-Conjugate-Odd-Powers-Gaussian-Diagonal-Bridge-Mod4-Periodicity/blob/7b36e4383aa8ef3d1f6dac643828bc3b13015fca/Teorema1610Giro.lean#L23)
+
+## Theorem 1615
+
+[MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation](https://github.com/ojco142857-code/MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation) · Statement of Theorem #1615
+
+GitHub · 2026-12-29T04:44:03Z  
+[Primer registro Lean · 2026-12-29T04:44:02Z](https://github.com/ojco142857-code/MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation/commit/8291b8ba4fdc2594032a9f6d76d44457640cb02f)  
+Colombia · 2026-12-28T23:44:02-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1615-Odd-Exponent-Mixed-Closure-P-Ge-73-Gaussian-Second-Order-Rotation/blob/8291b8ba4fdc2594032a9f6d76d44457640cb02f/Teorema1615FinImpar.lean#L34)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25756947)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25756948)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25757130)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25757131)
 
 ## Theorem 1742
 
