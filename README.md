@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**184 distinct numbered theorems / teoremas numerados distintos** · **161 public repositories** · 161 scanned for source files · 0 pending · 160 linked to Zenodo
+**211 distinct numbered theorems / teoremas numerados distintos** · **188 public repositories** · 188 scanned for source files · 0 pending · 188 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**184 de 184 teoremas con fecha Lean** · 160 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**211 de 211 teoremas con fecha Lean** · 188 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–962](blocks/theorems-00001.md) · [967–1755](blocks/theorems-00002.md)
+[1–788](blocks/theorems-00001.md) · [789–1570](blocks/theorems-00002.md) · [1571–1755](blocks/theorems-00003.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
-- 2026-12-30 · [MILO-Theorem-202-Gaussian-Normalization-Mod7-Family-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-202-Gaussian-Normalization-Mod7-Family-5a-17-661)
-- 2026-12-30 · [MILO-Theorem-592-Antisymmetric-QR-Symmetry-Dp-Position-II](https://github.com/ojco142857-code/MILO-Theorem-592-Antisymmetric-QR-Symmetry-Dp-Position-II)
-- 2026-12-30 · [MILO-Theorem-787-Local-Mod5-Obstruction-5-Dvd-A-System-153](https://github.com/ojco142857-code/MILO-Theorem-787-Local-Mod5-Obstruction-5-Dvd-A-System-153)
-- 2026-12-30 · [MILO-Theorem-397-UV5101-Block2-NonVanishing-H17-Mod5101](https://github.com/ojco142857-code/MILO-Theorem-397-UV5101-Block2-NonVanishing-H17-Mod5101)
-- 2026-12-30 · [MILO-Theorem-982-F1-15-Exact-Exclusion-Band-6M-Pure-Lean4](https://github.com/ojco142857-code/MILO-Theorem-982-F1-15-Exact-Exclusion-Band-6M-Pure-Lean4)
-- 2026-12-30 · [MILO-Theorem-7-Constructive-Mixed-Axes-Coprimality-Closure-N1-N2](https://github.com/ojco142857-code/MILO-Theorem-7-Constructive-Mixed-Axes-Coprimality-Closure-N1-N2)
-- 2026-12-30 · [MILO-Theorem-1372-Unit-Squares-Mod9-Filter-3-Dvd-H-SC10-C1](https://github.com/ojco142857-code/MILO-Theorem-1372-Unit-Squares-Mod9-Filter-3-Dvd-H-SC10-C1)
-- 2026-12-30 · [MILO-Theorem-295-Mod625-Norm-Certificate-144-Equations-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-295-Mod625-Norm-Certificate-144-Equations-5a-17-661)
-- 2026-12-30 · [MILO-Theorem-1660-Local-Mod9-Obstruction-X2-Minus-3Y2-Factor-Filter](https://github.com/ojco142857-code/MILO-Theorem-1660-Local-Mod9-Obstruction-X2-Minus-3Y2-Factor-Filter)
-- 2026-12-30 · [MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2)
+- 2026-12-30 · [MILO-Theorem-597-Unconditional-Bound-F-Lt-Q-Mod8-Branch-C1](https://github.com/ojco142857-code/MILO-Theorem-597-Unconditional-Bound-F-Lt-Q-Mod8-Branch-C1)
+- 2026-12-30 · [MILO-Theorem-1182-Non-Square-Invariance-Under-Times-2-Mod97](https://github.com/ojco142857-code/MILO-Theorem-1182-Non-Square-Invariance-Under-Times-2-Mod97)
+- 2026-12-30 · [MILO-Theorem-792-Unconditional-Closure-MG153-For-All-Integer-F](https://github.com/ojco142857-code/MILO-Theorem-792-Unconditional-Closure-MG153-For-All-Integer-F)
+- 2026-12-30 · [MILO-Theorem-402-Non-Vanishing-H661-Mod5101-Progression-4080t2](https://github.com/ojco142857-code/MILO-Theorem-402-Non-Vanishing-H661-Mod5101-Progression-4080t2)
+- 2026-12-30 · [MILO-Theorem-987-Formula1-Final-Block20-Isolated-6M-Pure-Lean4](https://github.com/ojco142857-code/MILO-Theorem-987-Formula1-Final-Block20-Isolated-6M-Pure-Lean4)
+- 2026-12-30 · [MILO-Theorem-12-Cross-Divisibility-Fundamental-Mixed-Asymmetric](https://github.com/ojco142857-code/MILO-Theorem-12-Cross-Divisibility-Fundamental-Mixed-Asymmetric)
+- 2026-12-30 · [MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10](https://github.com/ojco142857-code/MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10)
+- 2026-12-30 · [MILO-Theorem-204-Period7-Exact-Order-4-F7i-Family-5a-17-661](https://github.com/ojco142857-code/MILO-Theorem-204-Period7-Exact-Order-4-F7i-Family-5a-17-661)
+- 2026-12-30 · [MILO-Theorem-1569-Optimal-Bounds-221-And-425-Composite-Support-N3](https://github.com/ojco142857-code/MILO-Theorem-1569-Optimal-Bounds-221-And-425-Composite-Support-N3)
+- 2026-12-30 · [MILO-Theorem-594-Divisibility-From-Square-Divisibility-Nat-C1](https://github.com/ojco142857-code/MILO-Theorem-594-Divisibility-From-Square-Divisibility-Nat-C1)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–161](blocks/00002.md)
+[1–100](blocks/00001.md) · [101–188](blocks/00002.md)
 
 ## Machine access
 
