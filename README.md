@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**240 distinct numbered theorems / teoremas numerados distintos** · **217 public repositories** · 217 scanned for source files · 0 pending · 188 linked to Zenodo
+**300 distinct numbered theorems / teoremas numerados distintos** · **277 public repositories** · 277 scanned for source files · 0 pending · 259 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**240 de 240 teoremas con fecha Lean** · 188 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**300 de 300 teoremas con fecha Lean** · 259 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–685](blocks/theorems-00001.md) · [690–1395](blocks/theorems-00002.md) · [1396–1755](blocks/theorems-00003.md)
+[1–685](blocks/theorems-00001.md) · [690–1395](blocks/theorems-00002.md) · [1396–3992](blocks/theorems-00003.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
-- 2026-12-31 · [MILO-Theorem-210-Reduced-Level191-Modular-Shift-Mod8-Nat](https://github.com/ojco142857-code/MILO-Theorem-210-Reduced-Level191-Modular-Shift-Mod8-Nat)
-- 2026-12-31 · [MILO-Theorem-1575-Multiplicative-Order-2s2-Congruence-Mixed-C2](https://github.com/ojco142857-code/MILO-Theorem-1575-Multiplicative-Order-2s2-Congruence-Mixed-C2)
-- 2026-12-31 · [MILO-Theorem-600-2Adic-Valuation-Separation-BranchB-PosI-C1](https://github.com/ojco142857-code/MILO-Theorem-600-2Adic-Valuation-Separation-BranchB-PosI-C1)
-- 2026-12-31 · [MILO-Theorem-1185-Check-Lt113-B-Certified-Sieve-Upper-Ladder](https://github.com/ojco142857-code/MILO-Theorem-1185-Check-Lt113-B-Certified-Sieve-Upper-Ladder)
-- 2026-12-31 · [MILO-Theorem-795-Corrected-Coupled-Reduction-N17-MG25](https://github.com/ojco142857-code/MILO-Theorem-795-Corrected-Coupled-Reduction-N17-MG25)
-- 2026-12-31 · [MILO-Theorem-405-Balance-945421-LCM-693600-Taxonomy-140-C1](https://github.com/ojco142857-code/MILO-Theorem-405-Balance-945421-LCM-693600-Taxonomy-140-C1)
-- 2026-12-31 · [MILO-Theorem-990-F2-03-Block-Kernel-Closure-6M-Section-8-55](https://github.com/ojco142857-code/MILO-Theorem-990-F2-03-Block-Kernel-Closure-6M-Section-8-55)
-- 2026-12-31 · [MILO-Theorem-15-Magnitude-Bound-I-From-Special-Q-Divisibility](https://github.com/ojco142857-code/MILO-Theorem-15-Magnitude-Bound-I-From-Special-Q-Divisibility)
-- 2026-12-31 · [MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10](https://github.com/ojco142857-code/MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10)
-- 2026-12-30 · [MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i)
+- 2026-12-31 · [MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3](https://github.com/ojco142857-code/MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3)
+- 2026-12-31 · [MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace](https://github.com/ojco142857-code/MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace)
+- 2026-12-31 · [MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3)
+- 2026-12-31 · [MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3)
+- 2026-12-31 · [MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split)
+- 2026-12-31 · [MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N)
+- 2026-12-31 · [MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3)
+- 2026-12-31 · [MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e)
+- 2026-12-31 · [MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime](https://github.com/ojco142857-code/MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime)
+- 2026-12-31 · [MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–217](blocks/00003.md)
+[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–277](blocks/00003.md)
 
 ## Machine access
 

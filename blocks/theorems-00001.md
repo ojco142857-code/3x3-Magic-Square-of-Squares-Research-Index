@@ -171,7 +171,11 @@ Colombia · 2026-12-30T18:19:24-05:00
 GitHub · 2026-12-31T02:37:01Z  
 [Primer registro Lean · 2026-12-31T02:36:59Z](https://github.com/ojco142857-code/MILO-Theorem-15-Magnitude-Bound-I-From-Special-Q-Divisibility/commit/5d998313500bf3d8e421e8e045e0441d8576f4bf)  
 Colombia · 2026-12-30T21:36:59-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-15-Magnitude-Bound-I-From-Special-Q-Divisibility/blob/5d998313500bf3d8e421e8e045e0441d8576f4bf/Teorema15CotaIDesdeEspecialQ.lean#L17)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-15-Magnitude-Bound-I-From-Special-Q-Divisibility/blob/5d998313500bf3d8e421e8e045e0441d8576f4bf/Teorema15CotaIDesdeEspecialQ.lean#L17)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819773)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819774)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819971)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819973)
 
 ## Theorem 30
 
@@ -457,7 +461,9 @@ Colombia · 2026-12-30T18:19:05-05:00
 GitHub · 2026-12-30T23:20:50Z  
 [Primer registro Lean · 2026-12-30T23:20:48Z](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/commit/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48)  
 Colombia · 2026-12-30T18:20:48-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/blob/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48/Teorema209Phase191Signed.lean#L50)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/blob/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48/Teorema209Phase191Signed.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815731)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815732)
 
 ## Theorem 210
 
@@ -466,7 +472,11 @@ Colombia · 2026-12-30T18:20:48-05:00
 GitHub · 2026-12-31T02:38:48Z  
 [Primer registro Lean · 2026-12-31T02:38:45Z](https://github.com/ojco142857-code/MILO-Theorem-210-Reduced-Level191-Modular-Shift-Mod8-Nat/commit/50e6140313a3c33dc0d38f2b59405a6a640cd4bc)  
 Colombia · 2026-12-30T21:38:45-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-210-Reduced-Level191-Modular-Shift-Mod8-Nat/blob/50e6140313a3c33dc0d38f2b59405a6a640cd4bc/Teorema210ReducedLevel191.lean#L37)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-210-Reduced-Level191-Modular-Shift-Mod8-Nat/blob/50e6140313a3c33dc0d38f2b59405a6a640cd4bc/Teorema210ReducedLevel191.lean#L37)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819880)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819881)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820050)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820051)
 
 ## Theorem 225
 
@@ -767,7 +777,11 @@ Colombia · 2026-12-30T18:19:43-05:00
 GitHub · 2026-12-31T02:37:35Z  
 [Primer registro Lean · 2026-12-31T02:37:34Z](https://github.com/ojco142857-code/MILO-Theorem-405-Balance-945421-LCM-693600-Taxonomy-140-C1/commit/ca6da79f21ea10271d5f5ef2c36f070601658f4e)  
 Colombia · 2026-12-30T21:37:34-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-405-Balance-945421-LCM-693600-Taxonomy-140-C1/blob/ca6da79f21ea10271d5f5ef2c36f070601658f4e/Teorema405Balance945421YTaxonomia140C1.lean#L61)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-405-Balance-945421-LCM-693600-Taxonomy-140-C1/blob/ca6da79f21ea10271d5f5ef2c36f070601658f4e/Teorema405Balance945421YTaxonomia140C1.lean#L61)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819794)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819796)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819990)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819991)
 
 ## Theorem 420
 
@@ -1087,7 +1101,11 @@ Colombia · 2026-12-30T18:20:11-05:00
 GitHub · 2026-12-31T02:38:20Z  
 [Primer registro Lean · 2026-12-31T02:38:18Z](https://github.com/ojco142857-code/MILO-Theorem-600-2Adic-Valuation-Separation-BranchB-PosI-C1/commit/e4594de266f12979abc191b9dd8c1a66687ced11)  
 Colombia · 2026-12-30T21:38:18-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-600-2Adic-Valuation-Separation-BranchB-PosI-C1/blob/e4594de266f12979abc191b9dd8c1a66687ced11/Teorema600CierreV2RamaBPosIC1.lean#L19)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-600-2Adic-Valuation-Separation-BranchB-PosI-C1/blob/e4594de266f12979abc191b9dd8c1a66687ced11/Teorema600CierreV2RamaBPosIC1.lean#L19)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819841)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819842)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820026)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820027)
 
 ## Theorem 615
 
