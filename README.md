@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**300 distinct numbered theorems / teoremas numerados distintos** · **277 public repositories** · 277 scanned for source files · 0 pending · 259 linked to Zenodo
+**311 distinct numbered theorems / teoremas numerados distintos** · **288 public repositories** · 288 scanned for source files · 0 pending · 259 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**300 de 300 teoremas con fecha Lean** · 259 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**311 de 311 teoremas con fecha Lean** · 259 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–685](blocks/theorems-00001.md) · [690–1395](blocks/theorems-00002.md) · [1396–3992](blocks/theorems-00003.md)
+[1–685](blocks/theorems-00001.md) · [690–1395](blocks/theorems-00002.md) · [1396–3992](blocks/theorems-00003.md) · [3993–4034](blocks/theorems-00004.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
-- 2026-12-31 · [MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3](https://github.com/ojco142857-code/MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3)
-- 2026-12-31 · [MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace](https://github.com/ojco142857-code/MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace)
-- 2026-12-31 · [MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3)
-- 2026-12-31 · [MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3)
-- 2026-12-31 · [MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split)
-- 2026-12-31 · [MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N)
-- 2026-12-31 · [MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3)
-- 2026-12-31 · [MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e)
-- 2026-12-31 · [MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime](https://github.com/ojco142857-code/MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime)
-- 2026-12-31 · [MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e)
+- 2026-12-31 · [MILO-Theorem-4034-Exterior-And-a-Le-2-Exclusion-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4034-Exterior-And-a-Le-2-Exclusion-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4033-Unitary-Window-5e-Le-2a-DatosN3-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4033-Unitary-Window-5e-Le-2a-DatosN3-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4032-Inverse-Gaussian-Height-Window-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4032-Inverse-Gaussian-Height-Window-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4031-Grid-Range-Six-Positions-Signs-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4031-Grid-Range-Six-Positions-Signs-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4030-Bilateral-Window-Four-Forms-K2-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4030-Bilateral-Window-Four-Forms-K2-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4029-Binary-Height-Bound-M-Le-280P3-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4029-Binary-Height-Bound-M-Le-280P3-Bridge3)
+- 2026-12-31 · [MILO-Theorem-4028-Binary-Form-Divisibility-fL2-gZ2-By-j](https://github.com/ojco142857-code/MILO-Theorem-4028-Binary-Form-Divisibility-fL2-gZ2-By-j)
+- 2026-12-31 · [MILO-Theorem-4027-Joint-Elimination-Free-Phase-Residual-B3](https://github.com/ojco142857-code/MILO-Theorem-4027-Joint-Elimination-Free-Phase-Residual-B3)
+- 2026-12-31 · [MILO-Theorem-3995-Fifth-Capture-Bound-5e-Le-2a-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3995-Fifth-Capture-Bound-5e-Le-2a-DatosN3-B3)
+- 2026-12-31 · [MILO-Theorem-3994-Conjugate-Phase-Exclusion-2e-Lt-a-Lt-5e-2](https://github.com/ojco142857-code/MILO-Theorem-3994-Conjugate-Phase-Exclusion-2e-Lt-a-Lt-5e-2)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–277](blocks/00003.md)
+[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–288](blocks/00003.md)
 
 ## Machine access
 
