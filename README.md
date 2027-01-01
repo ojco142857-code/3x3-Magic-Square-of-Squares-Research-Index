@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**311 distinct numbered theorems / teoremas numerados distintos** · **288 public repositories** · 288 scanned for source files · 0 pending · 259 linked to Zenodo
+**311 distinct numbered theorems / teoremas numerados distintos** · **288 public repositories** · 288 scanned for source files · 0 pending · 288 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**311 de 311 teoremas con fecha Lean** · 259 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**311 de 311 teoremas con fecha Lean** · 288 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 

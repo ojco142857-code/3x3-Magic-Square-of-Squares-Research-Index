@@ -153,7 +153,11 @@ Colombia · 2026-12-30T13:55:33-05:00
 GitHub · 2026-12-30T21:55:35Z  
 [Primer registro Lean · 2026-12-30T21:55:33Z](https://github.com/ojco142857-code/MILO-Theorem-13-Derived-Special-P-Divisibility-Asymmetric-Mixed/commit/e9bcd7c9484166c9a788476cb811c53df3883253)  
 Colombia · 2026-12-30T16:55:33-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-13-Derived-Special-P-Divisibility-Asymmetric-Mixed/blob/e9bcd7c9484166c9a788476cb811c53df3883253/Teorema13DivisibilidadEspecialPDeriva.lean#L17)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-13-Derived-Special-P-Divisibility-Asymmetric-Mixed/blob/e9bcd7c9484166c9a788476cb811c53df3883253/Teorema13DivisibilidadEspecialPDeriva.lean#L17)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811823)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811824)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812125)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812126)
 
 ## Theorem 14
 
@@ -162,7 +166,11 @@ Colombia · 2026-12-30T16:55:33-05:00
 GitHub · 2026-12-30T23:19:25Z  
 [Primer registro Lean · 2026-12-30T23:19:24Z](https://github.com/ojco142857-code/MILO-Theorem-14-Parity-Non-Vanishing-Coeff-Q-Asymmetric-Mixed/commit/7fdaa6964d8545dd1c1f30b8a54d8193e2d1956a)  
 Colombia · 2026-12-30T18:19:24-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-14-Parity-Non-Vanishing-Coeff-Q-Asymmetric-Mixed/blob/7fdaa6964d8545dd1c1f30b8a54d8193e2d1956a/Teorema14CoeffQNoNulo.lean#L17)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-14-Parity-Non-Vanishing-Coeff-Q-Asymmetric-Mixed/blob/7fdaa6964d8545dd1c1f30b8a54d8193e2d1956a/Teorema14CoeffQNoNulo.lean#L17)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815179)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815180)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815563)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815564)
 
 ## Theorem 15
 
@@ -443,7 +451,10 @@ Colombia · 2026-12-22T22:48:12-05:00
 GitHub · 2026-12-30T21:55:12Z  
 [Primer registro Lean · 2026-12-30T21:55:10Z](https://github.com/ojco142857-code/MILO-Theorem-207-Phase191-Order16-Periodicity-Family-5a-17-661/commit/af79efe604ae1fe6bae79e2d51cba3b4a1558fa5)  
 Colombia · 2026-12-30T16:55:10-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-207-Phase191-Order16-Periodicity-Family-5a-17-661/blob/af79efe604ae1fe6bae79e2d51cba3b4a1558fa5/Teorema207Phase191.lean#L50)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-207-Phase191-Order16-Periodicity-Family-5a-17-661/blob/af79efe604ae1fe6bae79e2d51cba3b4a1558fa5/Teorema207Phase191.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811782)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811783)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812078)
 
 ## Theorem 208
 
@@ -452,7 +463,9 @@ Colombia · 2026-12-30T16:55:10-05:00
 GitHub · 2026-12-30T23:19:06Z  
 [Primer registro Lean · 2026-12-30T23:19:05Z](https://github.com/ojco142857-code/MILO-Theorem-208-Phase7-Signed-Projective-Collapse-Mod2-F7i/commit/1654bd1f586fad56258099309647a6ea77d3349a)  
 Colombia · 2026-12-30T18:19:05-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-208-Phase7-Signed-Projective-Collapse-Mod2-F7i/blob/1654bd1f586fad56258099309647a6ea77d3349a/Teorema208Phase7Signed.lean#L50)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-208-Phase7-Signed-Projective-Collapse-Mod2-F7i/blob/1654bd1f586fad56258099309647a6ea77d3349a/Teorema208Phase7Signed.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815129)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815509)
 
 ## Theorem 209
 
@@ -462,6 +475,7 @@ GitHub · 2026-12-30T23:20:50Z
 [Primer registro Lean · 2026-12-30T23:20:48Z](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/commit/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48)  
 Colombia · 2026-12-30T18:20:48-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/blob/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48/Teorema209Phase191Signed.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815355)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815731)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815732)
 
@@ -759,7 +773,11 @@ Colombia · 2026-12-30T13:55:53-05:00
 GitHub · 2026-12-30T21:55:58Z  
 [Primer registro Lean · 2026-12-30T21:55:56Z](https://github.com/ojco142857-code/MILO-Theorem-403-Extended-Closure-Non-Vanishing-34-Classes-Mod110977/commit/6872fd0011b965dc0c8b839fabcd8afce4fd720c)  
 Colombia · 2026-12-30T16:55:56-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-403-Extended-Closure-Non-Vanishing-34-Classes-Mod110977/blob/6872fd0011b965dc0c8b839fabcd8afce4fd720c/Teorema403CierreAmpliadoNoAnulacion110.lean#L56)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-403-Extended-Closure-Non-Vanishing-34-Classes-Mod110977/blob/6872fd0011b965dc0c8b839fabcd8afce4fd720c/Teorema403CierreAmpliadoNoAnulacion110.lean#L56)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811856)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811857)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812166)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812167)
 
 ## Theorem 404
 
@@ -768,7 +786,10 @@ Colombia · 2026-12-30T16:55:56-05:00
 GitHub · 2026-12-30T23:19:44Z  
 [Primer registro Lean · 2026-12-30T23:19:43Z](https://github.com/ojco142857-code/MILO-Theorem-404-Universal-Extended-Closure-Mod5101-Mod110977/commit/1d41d68f692fb95d47ea2684a0361f0faa0423c6)  
 Colombia · 2026-12-30T18:19:43-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-404-Universal-Extended-Closure-Mod5101-Mod110977/blob/1d41d68f692fb95d47ea2684a0361f0faa0423c6/Teorema404CierreAmpliadoUniversal5101Y.lean#L63)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-404-Universal-Extended-Closure-Mod5101-Mod110977/blob/1d41d68f692fb95d47ea2684a0361f0faa0423c6/Teorema404CierreAmpliadoUniversal5101Y.lean#L63)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815214)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815215)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815603)
 
 ## Theorem 405
 
@@ -1083,7 +1104,10 @@ Colombia · 2026-12-30T13:56:21-05:00
 GitHub · 2026-12-30T21:56:28Z  
 [Primer registro Lean · 2026-12-30T21:56:27Z](https://github.com/ojco142857-code/MILO-Theorem-598-Strict-Orderings-PosI-Mm-Branch-C1/commit/494f0044b64f03108b55dd9cc2a977b50e277c03)  
 Colombia · 2026-12-30T16:56:27-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-598-Strict-Orderings-PosI-Mm-Branch-C1/blob/494f0044b64f03108b55dd9cc2a977b50e277c03/Teorema598OrdenEstrictoPosIMmC1.lean#L18)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-598-Strict-Orderings-PosI-Mm-Branch-C1/blob/494f0044b64f03108b55dd9cc2a977b50e277c03/Teorema598OrdenEstrictoPosIMmC1.lean#L18)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811910)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812237)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812238)
 
 ## Theorem 599
 
@@ -1092,7 +1116,10 @@ Colombia · 2026-12-30T16:56:27-05:00
 GitHub · 2026-12-30T23:20:14Z  
 [Primer registro Lean · 2026-12-30T23:20:11Z](https://github.com/ojco142857-code/MILO-Theorem-599-Mod8-Dichotomy-W-Divides-5Q-4sS-Branch-C1/commit/cba197f6d77ccf921e149ab6e43a5ae62a6d9351)  
 Colombia · 2026-12-30T18:20:11-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-599-Mod8-Dichotomy-W-Divides-5Q-4sS-Branch-C1/blob/cba197f6d77ccf921e149ab6e43a5ae62a6d9351/Teorema599DicotomiaMod85Q4SC1.lean#L18)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-599-Mod8-Dichotomy-W-Divides-5Q-4sS-Branch-C1/blob/cba197f6d77ccf921e149ab6e43a5ae62a6d9351/Teorema599DicotomiaMod85Q4SC1.lean#L18)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815312)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815676)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815677)
 
 ## Theorem 600
 

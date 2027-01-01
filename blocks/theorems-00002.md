@@ -212,7 +212,11 @@ Colombia · 2026-12-30T13:56:03-05:00
 GitHub · 2026-12-30T21:56:10Z  
 [Primer registro Lean · 2026-12-30T21:56:08Z](https://github.com/ojco142857-code/MILO-Theorem-793-Coupled-Algebraic-Reduction-N17-MG145/commit/0a3a5de8d26aef458d995219ba4ee0c6802da153)  
 Colombia · 2026-12-30T16:56:08-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-793-Coupled-Algebraic-Reduction-N17-MG145/blob/0a3a5de8d26aef458d995219ba4ee0c6802da153/Teorema793ReduccionAcopladaN17MG145.lean#L39)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-793-Coupled-Algebraic-Reduction-N17-MG145/blob/0a3a5de8d26aef458d995219ba4ee0c6802da153/Teorema793ReduccionAcopladaN17MG145.lean#L39)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811879)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811880)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812195)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812196)
 
 ## Theorem 794
 
@@ -221,7 +225,11 @@ Colombia · 2026-12-30T16:56:08-05:00
 GitHub · 2026-12-30T23:19:54Z  
 [Primer registro Lean · 2026-12-30T23:19:52Z](https://github.com/ojco142857-code/MILO-Theorem-794-Formal-Counterexample-Draft-8-44-N17-MG25/commit/844a606c71d31fb11d10bb7b32952837f484f025)  
 Colombia · 2026-12-30T18:19:52-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-794-Formal-Counterexample-Draft-8-44-N17-MG25/blob/844a606c71d31fb11d10bb7b32952837f484f025/Teorema794ContraejemploBorradorN17MG25.lean#L40)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-794-Formal-Counterexample-Draft-8-44-N17-MG25/blob/844a606c71d31fb11d10bb7b32952837f484f025/Teorema794ContraejemploBorradorN17MG25.lean#L40)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815251)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815252)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815630)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815631)
 
 ## Theorem 795
 
@@ -539,7 +547,10 @@ Colombia · 2026-12-30T13:55:43-05:00
 GitHub · 2026-12-30T21:55:46Z  
 [Primer registro Lean · 2026-12-30T21:55:44Z](https://github.com/ojco142857-code/MILO-Theorem-988-F2-01-Block-Kernel-Closure-6M-Section-8-55/commit/6834eb216180e3a08be47ed520433bc1b321ac43)  
 Colombia · 2026-12-30T16:55:44-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-988-F2-01-Block-Kernel-Closure-6M-Section-8-55/blob/6834eb216180e3a08be47ed520433bc1b321ac43/Teorema988F201.lean#L37)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-988-F2-01-Block-Kernel-Closure-6M-Section-8-55/blob/6834eb216180e3a08be47ed520433bc1b321ac43/Teorema988F201.lean#L37)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811836)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812148)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812149)
 
 ## Theorem 989
 
@@ -548,7 +559,11 @@ Colombia · 2026-12-30T16:55:44-05:00
 GitHub · 2026-12-30T23:19:35Z  
 [Primer registro Lean · 2026-12-30T23:19:34Z](https://github.com/ojco142857-code/MILO-Theorem-989-F2-02-Block-Kernel-Closure-6M-Section-8-55/commit/a372554d192cff8e2189c96ab9c4d0ad5b528e12)  
 Colombia · 2026-12-30T18:19:34-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-989-F2-02-Block-Kernel-Closure-6M-Section-8-55/blob/a372554d192cff8e2189c96ab9c4d0ad5b528e12/Teorema989F202.lean#L39)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-989-F2-02-Block-Kernel-Closure-6M-Section-8-55/blob/a372554d192cff8e2189c96ab9c4d0ad5b528e12/Teorema989F202.lean#L39)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815193)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815194)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815578)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815579)
 
 ## Theorem 990
 
@@ -851,7 +866,9 @@ Colombia · 2026-12-30T13:56:12-05:00
 GitHub · 2026-12-30T21:56:19Z  
 [Primer registro Lean · 2026-12-30T21:56:18Z](https://github.com/ojco142857-code/MILO-Theorem-1183-Quadratic-Obstruction-No-2-Mul-Sq-Mod109/commit/8ea01aae9c7f7a6ecd674dde737ee14dc7794532)  
 Colombia · 2026-12-30T16:56:18-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1183-Quadratic-Obstruction-No-2-Mul-Sq-Mod109/blob/8ea01aae9c7f7a6ecd674dde737ee14dc7794532/Teorema1183No2MulSq109.lean#L48)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1183-Quadratic-Obstruction-No-2-Mul-Sq-Mod109/blob/8ea01aae9c7f7a6ecd674dde737ee14dc7794532/Teorema1183No2MulSq109.lean#L48)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811898)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812217)
 
 ## Theorem 1184
 
@@ -860,7 +877,11 @@ Colombia · 2026-12-30T16:56:18-05:00
 GitHub · 2026-12-30T23:20:02Z  
 [Primer registro Lean · 2026-12-30T23:20:01Z](https://github.com/ojco142857-code/MILO-Theorem-1184-Check-Lt113-A-Certified-Sieve-Upper-Ladder/commit/49c06598d73ae2cd0eb165133bfe65824a8323f9)  
 Colombia · 2026-12-30T18:20:01-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1184-Check-Lt113-A-Certified-Sieve-Upper-Ladder/blob/49c06598d73ae2cd0eb165133bfe65824a8323f9/Teorema1184CheckLt113A.lean#L20)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1184-Check-Lt113-A-Certified-Sieve-Upper-Ladder/blob/49c06598d73ae2cd0eb165133bfe65824a8323f9/Teorema1184CheckLt113A.lean#L20)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815284)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815285)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815657)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815658)
 
 ## Theorem 1185
 
@@ -1166,7 +1187,11 @@ Colombia · 2026-12-30T13:55:23-05:00
 GitHub · 2026-12-30T21:55:24Z  
 [Primer registro Lean · 2026-12-30T21:55:23Z](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse/commit/86c03d5313c90825e4593ffb33cd4b43caab2006)  
 Colombia · 2026-12-30T16:55:23-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse/blob/86c03d5313c90825e4593ffb33cd4b43caab2006/Teorema1378Expansion.lean#L14)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse/blob/86c03d5313c90825e4593ffb33cd4b43caab2006/Teorema1378Expansion.lean#L14)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811805)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811806)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812106)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812108)
 
 ## Theorem 1379
 
@@ -1175,7 +1200,11 @@ Colombia · 2026-12-30T16:55:23-05:00
 GitHub · 2026-12-30T23:19:16Z  
 [Primer registro Lean · 2026-12-30T23:19:15Z](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion/commit/730fb36c7fcce775cc0de9b75f8e55f10c587f3d)  
 Colombia · 2026-12-30T18:19:15-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion/blob/730fb36c7fcce775cc0de9b75f8e55f10c587f3d/Teorema1379Filtro.lean#L14)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion/blob/730fb36c7fcce775cc0de9b75f8e55f10c587f3d/Teorema1379Filtro.lean#L14)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815152)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815153)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815538)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815539)
 
 ## Theorem 1380
 

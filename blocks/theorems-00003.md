@@ -273,7 +273,8 @@ GitHub · 2026-12-30T14:20:08Z
 Colombia · 2026-12-30T09:20:05-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1568-C-Elimination-ModD2-And-Congruence-Mod32-C2/blob/ab6e17b05f311f8eeb41c7670300183bdcfe8676/Teorema1568EliminacionCModD2.lean#L5)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25796409)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25796410)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25796410)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25807151)
 
 ## Theorem 1569
 
@@ -321,7 +322,10 @@ Colombia · 2026-12-22T22:28:15-05:00
 GitHub · 2026-12-30T21:54:58Z  
 [Primer registro Lean · 2026-12-30T21:54:55Z](https://github.com/ojco142857-code/MILO-Theorem-1572-Stepped-Collapse-Box-F1442-F221-Plus-Branch-C2/commit/d2491a3d47d065230dc9f66851033824e9e1b97d)  
 Colombia · 2026-12-30T16:54:55-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1572-Stepped-Collapse-Box-F1442-F221-Plus-Branch-C2/blob/d2491a3d47d065230dc9f66851033824e9e1b97d/Teorema1572ColapsoEscalonadoCajaF1442YF.lean#L50)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1572-Stepped-Collapse-Box-F1442-F221-Plus-Branch-C2/blob/d2491a3d47d065230dc9f66851033824e9e1b97d/Teorema1572ColapsoEscalonadoCajaF1442YF.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811759)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811760)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812062)
 
 ## Theorem 1573
 
@@ -330,7 +334,9 @@ Colombia · 2026-12-30T16:54:55-05:00
 GitHub · 2026-12-30T21:56:38Z  
 [Primer registro Lean · 2026-12-30T21:56:37Z](https://github.com/ojco142857-code/MILO-Theorem-1573-SubcaseC-Box-Closures-N292-N4660-D425-C2/commit/69735325deb3ce87ed9351f2eaf165946aa0ae64)  
 Colombia · 2026-12-30T16:56:37-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1573-SubcaseC-Box-Closures-N292-N4660-D425-C2/blob/69735325deb3ce87ed9351f2eaf165946aa0ae64/Teorema1573CierresCajasSubcasoCN292YN46.lean#L50)
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1573-SubcaseC-Box-Closures-N292-N4660-D425-C2/blob/69735325deb3ce87ed9351f2eaf165946aa0ae64/Teorema1573CierresCajasSubcasoCN292YN46.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811928)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812252)
 
 ## Theorem 1574
 
@@ -340,7 +346,10 @@ GitHub · 2026-12-30T23:20:33Z
 [Primer registro Lean · 2026-12-30T23:20:31Z](https://github.com/ojco142857-code/MILO-Theorem-1574-Fermat-Euler-Descent-2y2-x4-1-Q-3-5-Mod8-C2/commit/215b6247603beab3252e84c43902d19a3e246a60)  
 Colombia · 2026-12-30T18:20:31-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1574-Fermat-Euler-Descent-2y2-x4-1-Q-3-5-Mod8-C2/blob/215b6247603beab3252e84c43902d19a3e246a60/Teorema1574CierreExponenteParYQ35Mod8Se.lean#L49)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815706)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815330)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815331)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815706)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815707)
 
 ## Theorem 1575
 
@@ -554,6 +563,7 @@ Colombia · 2026-12-31T07:59:20-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3938-Aligned-Grid-Closure-Six-Positions-Bridge3/blob/79a491aa7c73b31a610c4c0dfb2a8c2a9b4a26e3/Teorema3938CierreGrid3B.lean#L31)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25834840)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25834841)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838577)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838578)
 
 ## Theorem 3939
@@ -590,6 +600,7 @@ GitHub · 2026-12-31T12:59:59Z
 [Primer registro Lean · 2026-12-31T12:59:57Z](https://github.com/ojco142857-code/MILO-Theorem-3941-Simultaneous-Coprime-Divisibility-Inverse-B3/commit/b4092e3725fede7ebeac14cfbe83b5836d5aec41)  
 Colombia · 2026-12-31T07:59:57-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3941-Simultaneous-Coprime-Divisibility-Inverse-B3/blob/b4092e3725fede7ebeac14cfbe83b5836d5aec41/Teorema3941RepartoInverso.lean#L28)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25834882)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25834883)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838653)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838654)
@@ -707,6 +718,7 @@ Colombia · 2026-12-31T09:42:01-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3950-Positive-Sign-Closure-Coupled-Phases-B3/blob/f2a74b07c24c09cef5fb3d9e7fd7462e9f182559/Teorema3950Mas.lean#L29)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25837774)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25837775)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838355)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25838356)
 
 ## Theorem 3951
@@ -744,7 +756,9 @@ GitHub · 2026-12-31T15:49:14Z
 Colombia · 2026-12-31T10:49:11-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3953-Full-Unitary-Capture-Exclusion-DatosN3-B3/blob/f2e2be244c520933a008ab7d16920e22bd2f2ce7/Teorema3953CapturaUnitaria.lean#L40)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839437)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839438)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839438)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859780)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859781)
 
 ## Theorem 3954
 
@@ -755,7 +769,9 @@ GitHub · 2026-12-31T15:49:30Z
 Colombia · 2026-12-31T10:49:28-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3954-Partial-Capture-Necessity-Bridge3-DatosN3/blob/dfb6610d185d6d6476979e794aa3c223fe7622b3/Teorema3954ParcialNecesaria.lean#L40)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839461)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839462)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839462)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859792)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859793)
 
 ## Theorem 3955
 
@@ -766,7 +782,9 @@ GitHub · 2026-12-31T15:49:42Z
 Colombia · 2026-12-31T10:49:40-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3955-No-Partial-Capture-Closure-Bridge3/blob/1f0d3a67afcdf1085bdc3970250cc77940e5b845/Teorema3955CierreSinParcial.lean#L39)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839476)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839477)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839477)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859806)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859807)
 
 ## Theorem 3956
 
@@ -777,7 +795,9 @@ GitHub · 2026-12-31T15:49:55Z
 Colombia · 2026-12-31T10:49:53-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3956-Minimal-Exponent-p2q2r2-Closure-Bridge3/blob/f0369fdd0d7838595f829a9e329cd16383727d9d/Teorema3956ExponenteUno.lean#L39)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839495)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839496)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839496)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859820)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859821)
 
 ## Theorem 3957
 
@@ -788,7 +808,9 @@ GitHub · 2026-12-31T15:50:07Z
 Colombia · 2026-12-31T10:50:05-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3957-Bridge3-Equivalence-Partial-Capture-N3/blob/89efda4739b36139d967660b6f84d843772fb07c/Teorema3957EquivalenciaPuente.lean#L39)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839516)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839517)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839517)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859837)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859838)
 
 ## Theorem 3958
 
@@ -799,7 +821,9 @@ GitHub · 2026-12-31T15:50:20Z
 Colombia · 2026-12-31T10:50:18-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3958-Primary-Jump-P2-Multiple-N2-Bound-42/blob/eba672ac1088adc1ac3cbc81eb60b30040bbc6a7/Teorema3958SaltoResidual.lean#L22)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839534)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839535)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839535)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859845)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859846)
 
 ## Theorem 3959
 
@@ -810,7 +834,9 @@ GitHub · 2026-12-31T15:50:32Z
 Colombia · 2026-12-31T10:50:30-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3959-Direct-Exclusion-Pos-2X-2Y-Partial-B3/blob/a6f5beaa64e899937b1ea74deddb5ca0ee3c7b72/Teorema3959ParUno.lean#L22)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839552)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839553)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839553)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859857)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859858)
 
 ## Theorem 3960
 
@@ -821,7 +847,9 @@ GitHub · 2026-12-31T15:50:44Z
 Colombia · 2026-12-31T10:50:42-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3960-Direct-Exclusion-Pos-X-Y-Quad-Disc-B3/blob/5980eb5d9b8bbc777bb280f10ba5f40f4ab9d3a4/Teorema3960ParCuatro.lean#L22)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839574)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839575)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839575)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859879)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859880)
 
 ## Theorem 3961
 
@@ -832,7 +860,9 @@ GitHub · 2026-12-31T15:50:58Z
 Colombia · 2026-12-31T10:50:56-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3961-Direct-Exclusion-Pos-2Y-X3Y-Partial-B3/blob/7051a63c88b3245e23e8de7d4b6a6b5f19d8d3d3/Teorema3961ParMenos.lean#L22)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839595)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839596)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839596)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859915)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859916)
 
 ## Theorem 3962
 
@@ -843,7 +873,9 @@ GitHub · 2026-12-31T15:51:10Z
 Colombia · 2026-12-31T10:51:08-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3962-Direct-Exclusion-Pos-2X-3XY-Partial-B3/blob/93c49c1f08bbcda64580c18772abea1f659d95f4/Teorema3962ParMas.lean#L22)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839624)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839625)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25839625)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859930)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25859931)
 
 ## Theorem 3963
 
@@ -985,6 +1017,7 @@ Colombia · 2026-12-31T13:04:26-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3973-Conjugate-Phase-Exclusion-3e-Gt-2a-B3/blob/1840a89cd4fc0c2fbb146b633d69fdbfcada90a6/Teorema3973ConjugadoGauss.lean#L9)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842709)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842710)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842904)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842905)
 
 ## Theorem 3974
@@ -1023,6 +1056,7 @@ Colombia · 2026-12-31T13:05:07-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3976-Shared-Phase-Grid-Closure-All-Signs-B3/blob/4e8b11e3a71ef13bbb40e33998e8bc3a50553034/Teorema3976CompartidaGrid.lean#L13)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842779)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842780)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842951)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25842952)
 
 ## Theorem 3977
@@ -1165,7 +1199,8 @@ Colombia · 2026-12-31T14:10:58-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N/blob/6a8dd074460d8aace33d0c93c7cd43839db2bd9d/Teorema3987CuatroIguales.lean#L9)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844877)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844878)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845170)
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845170)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845171)
 
 ## Theorem 3988
 
@@ -1177,6 +1212,7 @@ Colombia · 2026-12-31T14:11:08-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split/blob/625eafc7b1a9fd24b25753351fcc0a93f69c536d/Teorema3988InversaIgual.lean#L10)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844904)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844905)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845203)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845204)
 
 ## Theorem 3989
