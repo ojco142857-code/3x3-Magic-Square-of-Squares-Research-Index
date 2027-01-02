@@ -1,4 +1,4 @@
-# MILO · 1–685
+# MILO · 1–628
 
 [Index](../README.md)
 
@@ -184,6 +184,19 @@ Colombia · 2026-12-30T21:36:59-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819774)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819971)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819973)
+
+## Theorem 16
+
+[MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure](https://github.com/ojco142857-code/MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure) · MILO Theorem #16 — Strict Bound |I| &lt; Q from Special Divisibility in the Asymmetric Mixed Closure
+
+GitHub · 2027-01-02T03:16:34Z  
+[Primer registro Lean · 2027-01-02T03:16:33Z](https://github.com/ojco142857-code/MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure/commit/5bc0392d9d4ccccf47b59dca6a07f1c919736862)  
+Colombia · 2027-01-01T22:16:33-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure/blob/5bc0392d9d4ccccf47b59dca6a07f1c919736862/Teorema16CotaIEstricta.lean#L17)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888169)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888170)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888269)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888270)
 
 ## Theorem 30
 
@@ -454,7 +467,8 @@ Colombia · 2026-12-30T16:55:10-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-207-Phase191-Order16-Periodicity-Family-5a-17-661/blob/af79efe604ae1fe6bae79e2d51cba3b4a1558fa5/Teorema207Phase191.lean#L50)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811782)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811783)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812078)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812078)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812079)
 
 ## Theorem 208
 
@@ -465,7 +479,9 @@ GitHub · 2026-12-30T23:19:06Z
 Colombia · 2026-12-30T18:19:05-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-208-Phase7-Signed-Projective-Collapse-Mod2-F7i/blob/1654bd1f586fad56258099309647a6ea77d3349a/Teorema208Phase7Signed.lean#L50)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815129)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815509)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815130)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815509)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815510)
 
 ## Theorem 209
 
@@ -475,6 +491,7 @@ GitHub · 2026-12-30T23:20:50Z
 [Primer registro Lean · 2026-12-30T23:20:48Z](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/commit/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48)  
 Colombia · 2026-12-30T18:20:48-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-209-Phase191-Signed-Projective-Collapse-Mod8-F191i/blob/a3c7d1c9d5672dc079b5f42bd5c2d18cfad21f48/Teorema209Phase191Signed.lean#L50)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815354)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815355)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815731)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815732)
@@ -491,6 +508,19 @@ Colombia · 2026-12-30T21:38:45-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819881)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820050)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820051)
+
+## Theorem 211
+
+[MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661](https://github.com/ojco142857-code/MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661) · MILO Theorem #211 — Modulo-7 Signed Relation Obstruction in the Even Case of Family 5^a * 17 * 661
+
+GitHub · 2027-01-02T03:18:15Z  
+[Primer registro Lean · 2027-01-02T03:18:13Z](https://github.com/ojco142857-code/MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661/commit/758d0c014fb8531fc25880136391cbe41c25461c)  
+Colombia · 2027-01-01T22:18:13-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661/blob/758d0c014fb8531fc25880136391cbe41c25461c/Teorema211C1Even.lean#L49)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888216)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888217)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888370)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888371)
 
 ## Theorem 225
 
@@ -789,7 +819,8 @@ Colombia · 2026-12-30T18:19:43-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-404-Universal-Extended-Closure-Mod5101-Mod110977/blob/1d41d68f692fb95d47ea2684a0361f0faa0423c6/Teorema404CierreAmpliadoUniversal5101Y.lean#L63)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815214)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815215)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815603)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815603)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815604)
 
 ## Theorem 405
 
@@ -803,6 +834,19 @@ Colombia · 2026-12-30T21:37:34-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819796)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819990)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819991)
+
+## Theorem 406
+
+[MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661](https://github.com/ojco142857-code/MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661) · MILO Theorem #406 — Exact Normalization and Modulo-48 Periods of the Gaussian Generator for r = 661
+
+GitHub · 2027-01-02T03:17:05Z  
+[Primer registro Lean · 2027-01-02T03:17:04Z](https://github.com/ojco142857-code/MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661/commit/c23df44bab64006a80ff14a407340228f7d51dd0)  
+Colombia · 2027-01-01T22:17:04-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661/blob/c23df44bab64006a80ff14a407340228f7d51dd0/Teorema406SubprogresionPeriodosR661Mod.lean#L60)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888185)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888186)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888303)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888304)
 
 ## Theorem 420
 
@@ -1106,6 +1150,7 @@ GitHub · 2026-12-30T21:56:28Z
 Colombia · 2026-12-30T16:56:27-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-598-Strict-Orderings-PosI-Mm-Branch-C1/blob/494f0044b64f03108b55dd9cc2a977b50e277c03/Teorema598OrdenEstrictoPosIMmC1.lean#L18)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811910)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811911)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812237)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812238)
 
@@ -1117,6 +1162,7 @@ GitHub · 2026-12-30T23:20:14Z
 [Primer registro Lean · 2026-12-30T23:20:11Z](https://github.com/ojco142857-code/MILO-Theorem-599-Mod8-Dichotomy-W-Divides-5Q-4sS-Branch-C1/commit/cba197f6d77ccf921e149ab6e43a5ae62a6d9351)  
 Colombia · 2026-12-30T18:20:11-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-599-Mod8-Dichotomy-W-Divides-5Q-4sS-Branch-C1/blob/cba197f6d77ccf921e149ab6e43a5ae62a6d9351/Teorema599DicotomiaMod85Q4SC1.lean#L18)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815311)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815312)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815676)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815677)
@@ -1133,6 +1179,19 @@ Colombia · 2026-12-30T21:38:18-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819842)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820026)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820027)
+
+## Theorem 601
+
+[MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat](https://github.com/ojco142857-code/MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat) · MILO Theorem #601 — Divisibility by the Square of the Greatest Common Divisor (w0 | z0^2 =&gt; w0 | gcd(w0, z0)^2)
+
+GitHub · 2027-01-02T03:17:49Z  
+[Primer registro Lean · 2027-01-02T03:17:47Z](https://github.com/ojco142857-code/MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat/commit/56befeb67e2121aebf62b00df789bf607f2f31a8)  
+Colombia · 2027-01-01T22:17:47-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat/blob/56befeb67e2121aebf62b00df789bf607f2f31a8/Teorema601W0DvdGcdSqNat.lean#L18)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888206)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888207)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888334)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888335)
 
 ## Theorem 615
 
@@ -1170,55 +1229,3 @@ Colombia · 2026-12-09T16:07:09-05:00
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-628-Double-Central-Closure-C2/blob/9989fdf95b61fee00d9a9f451abbc16320621c16/Teorema628CierreDobleCentral.lean#L12)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25024559)  
 [Zenodo · 2026-12-09](https://doi.org/10.5281/zenodo.25024560)
-
-## Theorem 635
-
-[MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P) · Teorema #635 de MILO (`acotamiento_50625_y_625_c2`)
-
-GitHub · 2026-12-29T01:16:34Z  
-[Primer registro Lean · 2026-12-29T01:17:32Z](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/commit/b74b839db74bef42633cd6cf478316317caa8b0e)  
-Colombia · 2026-12-28T20:17:32-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/blob/b74b839db74bef42633cd6cf478316317caa8b0e/Teorema635Acotamiento50625.lean#L22)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25736276)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25736277)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25739339)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25739340)
-
-## Theorem 640
-
-[MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants) · Statement of Theorem #640
-
-GitHub · 2026-12-29T04:43:41Z  
-[Primer registro Lean · 2026-12-29T04:43:40Z](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/commit/0203b13d13651d858b89d3611e6612b54b95a304)  
-Colombia · 2026-12-28T23:43:40-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/blob/0203b13d13651d858b89d3611e6612b54b95a304/Teorema640CotaF2MenorWPosI.lean#L18)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741198)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741199)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741666)  
-[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741667)
-
-## Theorem 656
-
-[MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2) · Teorema #656 de MILO — Cierre incondicional de (p = 5, d = 2), unicidad a = 4k_1 + 1 y reducción de h &gt; 1 en c = 2
-
-GitHub · 2026-12-30T00:58:16Z  
-[Primer registro Lean · 2026-12-30T00:58:13Z](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2/commit/78a7a80bc9d9d086110640b6026eda1ccd2745f3)  
-Colombia · 2026-12-29T19:58:13-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2/blob/78a7a80bc9d9d086110640b6026eda1ccd2745f3/Teorema656CierreP5D2.lean#L19)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25774483)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25774484)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25775083)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25775084)
-
-## Theorem 685
-
-[MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2) · Teorema #685 de MILO — Descomposición $N_* = k s^2$ ($k \ge 1$) y descenso exacto en la forma cuadrática $H = F_2 N_* + 8 K_A^2$
-
-GitHub · 2026-12-30T05:19:37Z  
-[Primer registro Lean · 2026-12-30T05:19:33Z](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2/commit/d063cbb42a7ea041c4af8d8285da06ae148b99c8)  
-Colombia · 2026-12-30T00:19:33-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2/blob/d063cbb42a7ea041c4af8d8285da06ae148b99c8/Teorema685DescomposicionKGeUno.lean#L21)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25779589)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25779590)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25790224)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25790225)

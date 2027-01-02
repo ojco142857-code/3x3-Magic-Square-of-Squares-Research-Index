@@ -1,6 +1,136 @@
-# MILO · 3993–4034
+# MILO · 3983–4034
 
 [Index](../README.md)
+
+## Theorem 3983
+
+[MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e) · Teorema #3983 de MILO — correccionBorde
+
+GitHub · 2026-12-31T19:10:20Z  
+[Primer registro Lean · 2026-12-31T19:10:19Z](https://github.com/ojco142857-code/MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e/commit/caca7e2afd163f783883835cc77e238252fbf31d)  
+Colombia · 2026-12-31T14:10:19-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3983-Boundary-Correction-Q-At-e-Eq-2-a-Minus-e/blob/caca7e2afd163f783883835cc77e238252fbf31d/Teorema3983CorreccionBorde.lean#L16)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844778)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844779)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845068)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845069)
+
+## Theorem 3984
+
+[MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime](https://github.com/ojco142857-code/MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime) · Teorema #3984 de MILO — existeCorreccion
+
+GitHub · 2026-12-31T19:10:30Z  
+[Primer registro Lean · 2026-12-31T19:10:29Z](https://github.com/ojco142857-code/MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime/commit/7974eed439300596a0a1ccff2ba7dcdeb511a603)  
+Colombia · 2026-12-31T14:10:29-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3984-Existence-Coupled-Correction-Same-Prime/blob/7974eed439300596a0a1ccff2ba7dcdeb511a603/Teorema3984ExisteCorreccion.lean#L8)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844796)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844797)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845094)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845095)
+
+## Theorem 3985
+
+[MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e](https://github.com/ojco142857-code/MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e) · Teorema #3985 de MILO — inversaMedia
+
+GitHub · 2026-12-31T19:10:40Z  
+[Primer registro Lean · 2026-12-31T19:10:39Z](https://github.com/ojco142857-code/MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e/commit/e7e5af5a07319d6aa718917fb84fbb3ea943797d)  
+Colombia · 2026-12-31T14:10:39-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3985-Inverse-Exclusion-Mid-Range-e-Gt-a-Minus-e/blob/e7e5af5a07319d6aa718917fb84fbb3ea943797d/Teorema3985InversaMedia.lean#L8)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844822)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844823)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845123)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845124)
+
+## Theorem 3986
+
+[MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3) · Teorema #3986 de MILO — desdeDatos
+
+GitHub · 2026-12-31T19:10:50Z  
+[Primer registro Lean · 2026-12-31T19:10:49Z](https://github.com/ojco142857-code/MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3/commit/57c423934c102630e618b06911853ba32dd63d34)  
+Colombia · 2026-12-31T14:10:49-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3986-Capture-Bound-2e-Le-a-From-DatosN3-B3/blob/57c423934c102630e618b06911853ba32dd63d34/Teorema3986DesdeDatos.lean#L8)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844848)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844849)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845143)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845144)
+
+## Theorem 3987
+
+[MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N) · Teorema #3987 de MILO — cuatroIguales
+
+GitHub · 2026-12-31T19:10:59Z  
+[Primer registro Lean · 2026-12-31T19:10:58Z](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N/commit/6a8dd074460d8aace33d0c93c7cd43839db2bd9d)  
+Colombia · 2026-12-31T14:10:58-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3987-Four-Equal-Positions-Corrected-Disc-K-Eq-N/blob/6a8dd074460d8aace33d0c93c7cd43839db2bd9d/Teorema3987CuatroIguales.lean#L9)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844877)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844878)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845170)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845171)
+
+## Theorem 3988
+
+[MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split) · Teorema #3988 de MILO — inversaIgual
+
+GitHub · 2026-12-31T19:11:09Z  
+[Primer registro Lean · 2026-12-31T19:11:08Z](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split/commit/625eafc7b1a9fd24b25753351fcc0a93f69c536d)  
+Colombia · 2026-12-31T14:11:08-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3988-Inverse-Phase-Incompatibility-Equal-Split/blob/625eafc7b1a9fd24b25753351fcc0a93f69c536d/Teorema3988InversaIgual.lean#L10)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844904)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844905)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845203)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845204)
+
+## Theorem 3989
+
+[MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3) · Teorema #3989 de MILO — capturaEstricta
+
+GitHub · 2026-12-31T19:11:19Z  
+[Primer registro Lean · 2026-12-31T19:11:18Z](https://github.com/ojco142857-code/MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3/commit/a9f8d24f8add3f8b07c4cd6e8e044f904a784958)  
+Colombia · 2026-12-31T14:11:18-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3989-Strict-Capture-Bound-2e-Lt-a-DatosN3-B3/blob/a9f8d24f8add3f8b07c4cd6e8e044f904a784958/Teorema3989CapturaEstricta.lean#L8)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844929)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844930)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845229)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845230)
+
+## Theorem 3990
+
+[MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3) · Teorema #3990 de MILO — productoResidual
+
+GitHub · 2026-12-31T19:11:29Z  
+[Primer registro Lean · 2026-12-31T19:11:28Z](https://github.com/ojco142857-code/MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3/commit/95bda683ebaeae8efb2c80a157c6ba86aeb79e39)  
+Colombia · 2026-12-31T14:11:28-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3990-Gaussian-Trace-Product-Identity-Bridge3/blob/95bda683ebaeae8efb2c80a157c6ba86aeb79e39/Teorema3990ProductoResidual.lean#L8)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844953)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844954)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845256)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845257)
+
+## Theorem 3991
+
+[MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace](https://github.com/ojco142857-code/MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace) · Teorema #3991 de MILO — noCancelacion
+
+GitHub · 2026-12-31T19:11:38Z  
+[Primer registro Lean · 2026-12-31T19:11:37Z](https://github.com/ojco142857-code/MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace/commit/b6846eabfc013ce055eb70ddfc065d11e5131c78)  
+Colombia · 2026-12-31T14:11:37-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3991-Non-Cancellation-Dominant-44-180s-Trace/blob/b6846eabfc013ce055eb70ddfc065d11e5131c78/Teorema3991NoCancelacion.lean#L9)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844980)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25844981)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845274)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845275)
+
+## Theorem 3992
+
+[MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3](https://github.com/ojco142857-code/MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3) · Teorema #3992 de MILO — saltoCuarta
+
+GitHub · 2026-12-31T19:11:48Z  
+[Primer registro Lean · 2026-12-31T19:11:47Z](https://github.com/ojco142857-code/MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3/commit/ede36453d795ff18032f5980426a7e089c572863)  
+Colombia · 2026-12-31T14:11:47-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-3992-Unified-Fourth-Power-Residual-Jump-B3/blob/ede36453d795ff18032f5980426a7e089c572863/Teorema3992SaltoCuarta.lean#L9)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845014)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845015)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845305)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25845306)
 
 ## Theorem 3993
 

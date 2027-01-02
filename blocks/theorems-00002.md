@@ -1,6 +1,58 @@
-# MILO · 690–1395
+# MILO · 635–1374
 
 [Index](../README.md)
+
+## Theorem 635
+
+[MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P) · Teorema #635 de MILO (`acotamiento_50625_y_625_c2`)
+
+GitHub · 2026-12-29T01:16:34Z  
+[Primer registro Lean · 2026-12-29T01:17:32Z](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/commit/b74b839db74bef42633cd6cf478316317caa8b0e)  
+Colombia · 2026-12-28T20:17:32-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-635-Polynomial-Decoupling-in-F-Divisor-15-Bound-Spectrum-Optimal-Constants-G2-Lt-P/blob/b74b839db74bef42633cd6cf478316317caa8b0e/Teorema635Acotamiento50625.lean#L22)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25736276)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25736277)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25739339)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25739340)
+
+## Theorem 640
+
+[MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants) · Statement of Theorem #640
+
+GitHub · 2026-12-29T04:43:41Z  
+[Primer registro Lean · 2026-12-29T04:43:40Z](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/commit/0203b13d13651d858b89d3611e6612b54b95a304)  
+Colombia · 2026-12-28T23:43:40-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-640-Strict-Bound-F2-Less-Than-W-PosI-2adic-Mod8-Four-Quadrants/blob/0203b13d13651d858b89d3611e6612b54b95a304/Teorema640CotaF2MenorWPosI.lean#L18)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741198)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741199)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741666)  
+[Zenodo · 2026-12-29](https://doi.org/10.5281/zenodo.25741667)
+
+## Theorem 656
+
+[MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2) · Teorema #656 de MILO — Cierre incondicional de (p = 5, d = 2), unicidad a = 4k_1 + 1 y reducción de h &gt; 1 en c = 2
+
+GitHub · 2026-12-30T00:58:16Z  
+[Primer registro Lean · 2026-12-30T00:58:13Z](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2/commit/78a7a80bc9d9d086110640b6026eda1ccd2745f3)  
+Colombia · 2026-12-29T19:58:13-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-656-Closure-P5-D2-Uniqueness-A-4k1-Plus-1-C2/blob/78a7a80bc9d9d086110640b6026eda1ccd2745f3/Teorema656CierreP5D2.lean#L19)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25774483)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25774484)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25775083)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25775084)
+
+## Theorem 685
+
+[MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2) · Teorema #685 de MILO — Descomposición $N_* = k s^2$ ($k \ge 1$) y descenso exacto en la forma cuadrática $H = F_2 N_* + 8 K_A^2$
+
+GitHub · 2026-12-30T05:19:37Z  
+[Primer registro Lean · 2026-12-30T05:19:33Z](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2/commit/d063cbb42a7ea041c4af8d8285da06ae148b99c8)  
+Colombia · 2026-12-30T00:19:33-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-685-Positive-Square-Divisor-Decomposition-Nstar-Eq-Ks2/blob/d063cbb42a7ea041c4af8d8285da06ae148b99c8/Teorema685DescomposicionKGeUno.lean#L21)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25779589)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25779590)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25790224)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25790225)
 
 ## Theorem 690
 
@@ -243,6 +295,19 @@ Colombia · 2026-12-30T21:37:50-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819804)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819995)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819996)
+
+## Theorem 796
+
+[MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2](https://github.com/ojco142857-code/MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2) · MILO Theorem #796 — Real Coupled System for N* = 17 and mG = 25 in Branch c = 2 of N3
+
+GitHub · 2027-01-02T03:17:20Z  
+[Primer registro Lean · 2027-01-02T03:17:17Z](https://github.com/ojco142857-code/MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2/commit/cde5b6abb838837c26d2e215923b294e2243d191)  
+Colombia · 2027-01-01T22:17:17-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2/blob/cde5b6abb838837c26d2e215923b294e2243d191/Teorema796SistemaRealN17MG25.lean#L38)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888192)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888193)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888312)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888313)
 
 ## Theorem 810
 
@@ -548,6 +613,7 @@ GitHub · 2026-12-30T21:55:46Z
 [Primer registro Lean · 2026-12-30T21:55:44Z](https://github.com/ojco142857-code/MILO-Theorem-988-F2-01-Block-Kernel-Closure-6M-Section-8-55/commit/6834eb216180e3a08be47ed520433bc1b321ac43)  
 Colombia · 2026-12-30T16:55:44-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-988-F2-01-Block-Kernel-Closure-6M-Section-8-55/blob/6834eb216180e3a08be47ed520433bc1b321ac43/Teorema988F201.lean#L37)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811835)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811836)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812148)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812149)
@@ -577,6 +643,19 @@ Colombia · 2026-12-30T21:37:12-05:00
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819783)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819980)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819981)
+
+## Theorem 991
+
+[MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure](https://github.com/ojco142857-code/MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure) · MILO Theorem #991 — Finite Exclusion Certificate for Formula 2 Block (j in [33, 42]) in the 6M Isolated Closure
+
+GitHub · 2027-01-02T03:16:53Z  
+[Primer registro Lean · 2027-01-02T03:16:46Z](https://github.com/ojco142857-code/MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure/commit/5f1acda983d1ab919d644d3761aefb8722970683)  
+Colombia · 2027-01-01T22:16:46-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure/blob/5f1acda983d1ab919d644d3761aefb8722970683/Teorema991F204.lean#L37)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888183)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888184)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888287)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888288)
 
 ## Theorem 1005
 
@@ -868,7 +947,9 @@ GitHub · 2026-12-30T21:56:19Z
 Colombia · 2026-12-30T16:56:18-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1183-Quadratic-Obstruction-No-2-Mul-Sq-Mod109/blob/8ea01aae9c7f7a6ecd674dde737ee14dc7794532/Teorema1183No2MulSq109.lean#L48)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811898)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812217)
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811899)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812217)  
+[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812218)
 
 ## Theorem 1184
 
@@ -891,9 +972,23 @@ GitHub · 2026-12-31T02:38:06Z
 [Primer registro Lean · 2026-12-31T02:38:04Z](https://github.com/ojco142857-code/MILO-Theorem-1185-Check-Lt113-B-Certified-Sieve-Upper-Ladder/commit/f7c52ba7da9af866e229c20fcb6fa8abb4dac17f)  
 Colombia · 2026-12-30T21:38:04-05:00  
 [Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1185-Check-Lt113-B-Certified-Sieve-Upper-Ladder/blob/f7c52ba7da9af866e229c20fcb6fa8abb4dac17f/Teorema1185CheckLt113B.lean#L20)  
+[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819818)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819819)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820014)  
 [Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25820015)
+
+## Theorem 1186
+
+[MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12](https://github.com/ojco142857-code/MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12) · MILO Theorem #1186 — Lower-Bound Ladder for Prime Divisors d = 1 (mod 12) of G from 61 to 113
+
+GitHub · 2027-01-02T03:17:33Z  
+[Primer registro Lean · 2027-01-02T03:17:31Z](https://github.com/ojco142857-code/MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12/commit/30f29893d81521096dd939487a0a37bbfbe709db)  
+Colombia · 2027-01-01T22:17:31-05:00  
+[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12/blob/30f29893d81521096dd939487a0a37bbfbe709db/Teorema1186EscaleraDPrima61A113.lean#L46)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888202)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888203)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888325)  
+[Zenodo · 2027-01-02](https://doi.org/10.5281/zenodo.25888326)
 
 ## Theorem 1200
 
@@ -1140,94 +1235,3 @@ Colombia · 2026-12-30T10:53:15-05:00
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25798912)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25799283)  
 [Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25799284)
-
-## Theorem 1375
-
-[MILO-Theorem-1375-Mod-9-Exponent-Filter-in-SC10-filtro-](https://github.com/ojco142857-code/MILO-Theorem-1375-Mod-9-Exponent-Filter-in-SC10-filtro-) · Teorema #1375 de MILO — Filtro módulo 9 para exponentes en `#10 SC` (`filtro`)
-
-GitHub · 2026-12-22T03:32:42Z  
-[Primer registro Lean · 2026-12-22T03:33:25Z](https://github.com/ojco142857-code/MILO-Theorem-1375-Mod-9-Exponent-Filter-in-SC10-filtro-/commit/f5a3bc9f13bd680ef940c212ec77cfae15439d72)  
-Colombia · 2026-12-21T22:33:25-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1375-Mod-9-Exponent-Filter-in-SC10-filtro-/blob/f5a3bc9f13bd680ef940c212ec77cfae15439d72/Teorema1375FiltroMod9.lean#L12)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511978)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25511979)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697415)  
-[Zenodo · 2026-12-22](https://doi.org/10.5281/zenodo.25697416)
-
-## Theorem 1376
-
-[MILO-Theorem-1376-Mod-6-Odd-Exponent-Class-in-SC10-clase_impar-](https://github.com/ojco142857-code/MILO-Theorem-1376-Mod-6-Odd-Exponent-Class-in-SC10-clase_impar-) · Teorema #1376 de MILO — Clase Impar Módulo 6 del Exponente Compuesto en SC10 (`MILO.SC10Mod9.clase_impar`)
-
-GitHub · 2026-12-23T00:23:40Z  
-[Primer registro Lean · 2026-12-23T00:24:26Z](https://github.com/ojco142857-code/MILO-Theorem-1376-Mod-6-Odd-Exponent-Class-in-SC10-clase_impar-/commit/559871e9c2db90934939c1f41472216a7a922d04)  
-Colombia · 2026-12-22T19:24:26-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1376-Mod-6-Odd-Exponent-Class-in-SC10-clase_impar-/blob/559871e9c2db90934939c1f41472216a7a922d04/Teorema1376ClaseImparSC10.lean#L8)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547786)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25547787)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697425)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697426)
-
-## Theorem 1377
-
-[MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10](https://github.com/ojco142857-code/MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10) · Teorema #1377 de MILO (`MILO.SC10Mod9.ejemplo`) / MILO Theorem #1377 (`MILO.SC10Mod9.ejemplo`)
-
-GitHub · 2026-12-30T18:55:27Z  
-[Primer registro Lean · 2026-12-30T18:55:23Z](https://github.com/ojco142857-code/MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10/commit/b580608bb817ca3f2a4db3307809c75e24a3ac2b)  
-Colombia · 2026-12-30T13:55:23-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1377-Minimal-Witness-13-17-181-Mod9-Filter-SC10/blob/b580608bb817ca3f2a4db3307809c75e24a3ac2b/Teorema1377EjemploMod9.lean#L13)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25804727)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25804728)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25805039)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25805040)
-
-## Theorem 1378
-
-[MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse) · Teorema #1378 de MILO (`MILO.SC10Mod27.expansion`)
-
-GitHub · 2026-12-30T21:55:24Z  
-[Primer registro Lean · 2026-12-30T21:55:23Z](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse/commit/86c03d5313c90825e4593ffb33cd4b43caab2006)  
-Colombia · 2026-12-30T16:55:23-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1378-Linear-Expansion-Mod27-SC10-Cubic-Collapse/blob/86c03d5313c90825e4593ffb33cd4b43caab2006/Teorema1378Expansion.lean#L14)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811805)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25811806)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812106)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25812108)
-
-## Theorem 1379
-
-[MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion) · MILO Theorem #1379 — Mod-27 Quadratic Filter for Subcase #10 SC: Excluding (As+Bb-Cc) = 2 (mod 3)
-
-GitHub · 2026-12-30T23:19:16Z  
-[Primer registro Lean · 2026-12-30T23:19:15Z](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion/commit/730fb36c7fcce775cc0de9b75f8e55f10c587f3d)  
-Colombia · 2026-12-30T18:19:15-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1379-Mod27-Quadratic-Filter-SC10-Exclusion/blob/730fb36c7fcce775cc0de9b75f8e55f10c587f3d/Teorema1379Filtro.lean#L14)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815152)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815153)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815538)  
-[Zenodo · 2026-12-30](https://doi.org/10.5281/zenodo.25815539)
-
-## Theorem 1380
-
-[MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10](https://github.com/ojco142857-code/MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10) · MILO Theorem #1380 — Exact Polynomial Coefficient Extraction Mod 27 for (4+9j)^3 and (7+9j)^3
-
-GitHub · 2026-12-31T02:36:45Z  
-[Primer registro Lean · 2026-12-31T02:36:43Z](https://github.com/ojco142857-code/MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10/commit/964673a05b0262f5cdc800b8f02f8f5be3c702de)  
-Colombia · 2026-12-30T21:36:43-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1380-Cubic-Coefficient-Extraction-Mod27-SC10/blob/964673a05b0262f5cdc800b8f02f8f5be3c702de/Teorema1380Coeficiente.lean#L14)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819761)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819762)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819958)  
-[Zenodo · 2026-12-31](https://doi.org/10.5281/zenodo.25819959)
-
-## Theorem 1395
-
-[MILO-Theorem-1395-SC10-Mod-5-Quadratic-Filter](https://github.com/ojco142857-code/MILO-Theorem-1395-SC10-Mod-5-Quadratic-Filter) · Teorema #1395 de MILO — Filtro cuadrático módulo 5 en SC10 (`filtro5`)
-
-GitHub · 2026-12-23T22:53:42Z  
-[Primer registro Lean · 2026-12-23T22:54:28Z](https://github.com/ojco142857-code/MILO-Theorem-1395-SC10-Mod-5-Quadratic-Filter/commit/213671bed37abcdd790ae1f83ec47331463c5089)  
-Colombia · 2026-12-23T17:54:28-05:00  
-[Fuente histórica](https://github.com/ojco142857-code/MILO-Theorem-1395-SC10-Mod-5-Quadratic-Filter/blob/213671bed37abcdd790ae1f83ec47331463c5089/Teorema1395Filtro5SC10.lean#L6)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583504)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25583505)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697433)  
-[Zenodo · 2026-12-23](https://doi.org/10.5281/zenodo.25697434)

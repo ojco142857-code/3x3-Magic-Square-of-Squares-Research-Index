@@ -1,6 +1,6 @@
 # MILO · 3×3 Magic Square of Squares Research Index
 
-**311 distinct numbered theorems / teoremas numerados distintos** · **288 public repositories** · 288 scanned for source files · 0 pending · 288 linked to Zenodo
+**321 distinct numbered theorems / teoremas numerados distintos** · **298 public repositories** · 298 scanned for source files · 0 pending · 298 linked to Zenodo
 
 [Guillermo Antonio Rojas Aviles](https://orcid.org/0009-0006-4857-2093) · [Proyecto MILO](https://cuadradosmagicos3x3.com/)
 
@@ -10,7 +10,7 @@ Catálogo de cuadrados mágicos de cuadrados perfectos distintos. Cada registro 
 
 ## Chronology / Cronología
 
-**311 de 311 teoremas con fecha Lean** · 288 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
+**321 de 321 teoremas con fecha Lean** · 298 repositorios con fecha de publicación de Zenodo según DataCite o Zenodo.
 
 Cada entrada muestra la creación del repositorio, la hora del commit en UTC y Colombia y el enlace al código histórico. Para cada bloque se busca la declaración exacta de cada teorema. Para cada repositorio individual o serie se identifica el primer commit con una línea de declaración Lean de teorema o lema. Se recorre la rama predeterminada por su primer padre. La fecha Git no acredita por sí sola la primera difusión pública ni la prioridad científica. Zenodo se muestra por DOI y sin hora cuando solo se dispone del día.
 
@@ -18,7 +18,7 @@ First Lean evidence uses Git committer time, not a public release timestamp. See
 
 ## Theorem index / Índice por número
 
-[1–685](blocks/theorems-00001.md) · [690–1395](blocks/theorems-00002.md) · [1396–3992](blocks/theorems-00003.md) · [3993–4034](blocks/theorems-00004.md)
+[1–628](blocks/theorems-00001.md) · [635–1374](blocks/theorems-00002.md) · [1375–3982](blocks/theorems-00003.md) · [3983–4034](blocks/theorems-00004.md)
 
 ## MILO blocks / Teoremas por bloque
 
@@ -35,22 +35,22 @@ Cada número abre la declaración Lean. El índice cuenta cada número una vez y
 
 ## Latest repositories / Últimos repositorios
 
-- 2026-12-31 · [MILO-Theorem-4034-Exterior-And-a-Le-2-Exclusion-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4034-Exterior-And-a-Le-2-Exclusion-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4033-Unitary-Window-5e-Le-2a-DatosN3-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4033-Unitary-Window-5e-Le-2a-DatosN3-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4032-Inverse-Gaussian-Height-Window-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4032-Inverse-Gaussian-Height-Window-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4031-Grid-Range-Six-Positions-Signs-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4031-Grid-Range-Six-Positions-Signs-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4030-Bilateral-Window-Four-Forms-K2-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4030-Bilateral-Window-Four-Forms-K2-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4029-Binary-Height-Bound-M-Le-280P3-Bridge3](https://github.com/ojco142857-code/MILO-Theorem-4029-Binary-Height-Bound-M-Le-280P3-Bridge3)
-- 2026-12-31 · [MILO-Theorem-4028-Binary-Form-Divisibility-fL2-gZ2-By-j](https://github.com/ojco142857-code/MILO-Theorem-4028-Binary-Form-Divisibility-fL2-gZ2-By-j)
-- 2026-12-31 · [MILO-Theorem-4027-Joint-Elimination-Free-Phase-Residual-B3](https://github.com/ojco142857-code/MILO-Theorem-4027-Joint-Elimination-Free-Phase-Residual-B3)
-- 2026-12-31 · [MILO-Theorem-3995-Fifth-Capture-Bound-5e-Le-2a-DatosN3-B3](https://github.com/ojco142857-code/MILO-Theorem-3995-Fifth-Capture-Bound-5e-Le-2a-DatosN3-B3)
-- 2026-12-31 · [MILO-Theorem-3994-Conjugate-Phase-Exclusion-2e-Lt-a-Lt-5e-2](https://github.com/ojco142857-code/MILO-Theorem-3994-Conjugate-Phase-Exclusion-2e-Lt-a-Lt-5e-2)
+- 2027-01-02 · [MILO-Theorem-1382-Mod18-Restriction-Triple-13-17-181-SC10-Mod27](https://github.com/ojco142857-code/MILO-Theorem-1382-Mod18-Restriction-Triple-13-17-181-SC10-Mod27)
+- 2027-01-02 · [MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661](https://github.com/ojco142857-code/MILO-Theorem-211-Signed-Relation-Obstruction-Mod7-Even-Case-661)
+- 2027-01-02 · [MILO-Theorem-1576-Exponent-Bounds-And-H-nD-Unitary-Mixed-Sector](https://github.com/ojco142857-code/MILO-Theorem-1576-Exponent-Bounds-And-H-nD-Unitary-Mixed-Sector)
+- 2027-01-02 · [MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat](https://github.com/ojco142857-code/MILO-Theorem-601-Divisibility-By-Square-Of-GCD-Nat)
+- 2027-01-02 · [MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12](https://github.com/ojco142857-code/MILO-Theorem-1186-Prime-Divisor-Ladder-61-To-113-Mod12)
+- 2027-01-02 · [MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2](https://github.com/ojco142857-code/MILO-Theorem-796-Coupled-Real-System-N17-mG25-Branch-C2)
+- 2027-01-02 · [MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661](https://github.com/ojco142857-code/MILO-Theorem-406-Gaussian-Normalization-Periods-Mod48-r661)
+- 2027-01-02 · [MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure](https://github.com/ojco142857-code/MILO-Theorem-991-Finite-Exclusion-Formula2-Block-33-42-6M-Closure)
+- 2027-01-02 · [MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure](https://github.com/ojco142857-code/MILO-Theorem-16-Strict-Bound-Abs-I-Lt-Q-Asymmetric-Mixed-Closure)
+- 2027-01-02 · [MILO-Theorem-1381-Uniqueness-Forbidden-Class-Mod3-SC10-Mod27](https://github.com/ojco142857-code/MILO-Theorem-1381-Uniqueness-Forbidden-Class-Mod3-SC10-Mod27)
 
 ## Repository inventory / Inventario de repositorios
 
 Ordered by GitHub repository ID. Each link shows up to 100 records.
 
-[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–288](blocks/00003.md)
+[1–100](blocks/00001.md) · [101–200](blocks/00002.md) · [201–298](blocks/00003.md)
 
 ## Machine access
 
